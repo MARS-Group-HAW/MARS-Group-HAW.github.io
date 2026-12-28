@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Research · MARS · HAW Hamburg</title>
+<link rel="icon" href="/portal-assets/mars-logo.png">
+<link rel="stylesheet" href="/portal-assets/site.css">
+<link rel="stylesheet" href="/portal-assets/students.css">
+</head><body>
+<header class="wrap"><a class="brand" href="/" aria-label="MARS home">
+<img class="full" src="/portal-assets/mars-full.webp" alt="MARS · Multi-Agent Research &amp; Simulation">
+<span class="compact"><img src="/portal-assets/mars-logo.png" alt="" width="44" height="44">MARS</span></a>
+<button id="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav id="navigation"><a href="/research/" aria-current="page">Research</a>
+<a href="/publications/">Publications</a>
+<a href="/framework/">Framework</a>
+<details class="students-menu"><summary>Students</summary><div><a href="/thesis-topics/">Thesis topics</a><a href="/student-work/">Student work</a></div></details>
+<a href="/people/">Team</a>
+<a href="/contact/" class="btn">Contact</a></nav></header>
+<main class="inner research"><div class="page wrap">
+    <div class="crumb"><a href="/">Home</a> / Research</div>
+    <div class="research-body"><div class="tag">Research agenda</div>
+<h1>Towards <em>Predictive Digital Twins</em> of Human-Environment Systems</h1>
+<p class="intro">What happens when people act on a forecast? Our goal is to connect observations of the physical world with models of individual decisions, then test the resulting predictions against real events.</p>
+<section class="foundation">
+  <div class="tag">What we build on</div>
+  <h2>From individual choices to city traffic</h2>
+  <p>The MARS Framework lets us model individual agents in a shared spatial environment. In SmartOpenHamburg, simulated residents follow daily schedules and travel across several transport networks. This gives us a starting point for studying how the decisions of many travellers change conditions for everyone else.</p>
+  <a class="link" href="/framework/">Explore the framework and mobility model →</a>
+</section>
+<section class="agenda">
+  <div class="tag">What we want to test</div>
+  <h2>Five research questions</h2>
+  <div class="areas"><div class="topic"><span class="num">01 / Geospatial foundation models</span>
+    <h3>What can a satellite tell us about freight demand?</h3><p>Test whether satellite embeddings improve estimates beyond road maps and land-use records, especially in districts with few traffic sensors.</p>
+    <a class="link" href="/thesis-topics/#B3">Related thesis · B3 →</a><span class="link"><a href="/publications/?area=geo">Related publications →</a></span></div>
+<div class="topic"><span class="num">02 / Human behaviour</span>
+    <h3>Which decisions explain the patterns we observe?</h3><p>Different individual choices can produce the same traffic counts. Compare alternative behavioural rules against independent observations before using them to predict responses to an intervention.</p>
+    <a class="link" href="/thesis-topics/#M2">Related thesis · M2 →</a><span class="link"><a href="/publications/?area=human">Related publications →</a></span></div>
+<div class="topic"><span class="num">03 / Hybrid prediction</span>
+    <h3>When does simulating agents improve a forecast?</h3><p>Combine statistical forecasts with simulated decisions. Test whether modelling interactions improves predictions during disruptions, when past traffic patterns may be less informative.</p>
+    <a class="link" href="/thesis-topics/#M3">Related thesis · M3 →</a><span class="link"><a href="/publications/?area=hybrid">Related publications →</a></span></div>
+<div class="topic"><span class="num">04 / Adaptive digital twins</span>
+    <h3>When should the twin change its predictions?</h3><p>Update the simulation as sensor readings arrive. Track uncertainty to identify when new evidence changes the preferred intervention and when it is too weak to justify a change.</p>
+    <a class="link" href="/thesis-topics/#M5">Related thesis · M5 →</a><span class="link"><a href="/publications/?area=twins">Related publications →</a></span></div>
+<div class="topic"><span class="num">05 / Agentic AI</span>
+    <h3>Can an AI agent run a reproducible experiment?</h3><p>Give an AI agent the task of planning and calibrating simulation runs. Compare its results with conventional optimisation under the same budget. Ask an independent researcher to reproduce its choices from the experiment log.</p>
+    <a class="link" href="/thesis-topics/#M4">Related thesis · M4 →</a><span class="link"><a href="/publications/?area=agents">Related publications →</a></span></div></div>
+</section>
+<aside id="hamburg" class="feature">
+  <div class="tag">Proposed pilot · Port of Hamburg</div>
+  <h2>One closure, three responses</h2>
+  <p>A road near the port closes. What happens to delivery windows if dispatchers follow a common detour, let drivers choose routes independently or stagger departures?</p>
+  <h3>Reconstruct a disruption</h3>
+  <p>We would combine road maps, time-stamped closures and traffic counts. Annual AlphaEarth Foundations embeddings could describe the surrounding land use. Operational records would establish when the road closed and how long deliveries took.</p>
+  <h3>Measure what each model adds</h3>
+  <p>Compare a statistical forecast with two MARS simulations, one with satellite features and one without. Reserve entire corridors and later events for testing. Measure arrival-time error, missed delivery windows and the reliability of prediction intervals.</p>
+  <h3>Test transfer to a second port</h3>
+  <p>How much local data would it take to reproduce the result elsewhere? A comparison with a Canadian port could reveal which behavioural assumptions travel well and which need local calibration.</p>
+  <a class="link" href="/contact/">Discuss a research collaboration →</a>
+</aside>
+</div></div></main>
+<footer class="wrap"><div class="row"><strong>MARS · HAW Hamburg</strong>
+
+<a href="https://github.com/MARS-Group-HAW/">GitHub</a>
+<a href="https://www.mars-group.org/imprint/">Imprint</a></div></footer>
+<script src="/portal-assets/menu.js"></script>
+
+
+
+</body></html>
