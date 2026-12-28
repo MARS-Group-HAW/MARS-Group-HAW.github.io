@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B1",
+    "title": "Integrating AlphaEarth embeddings into MARS",
+    "question": "Can satellite features help distinguish industrial and residential land in Hamburg?",
+    "task": "Use one year of public embeddings and labelled land-use polygons. Compare a simple classifier with a baseline using conventional map features. Reserve a separate district for testing.",
+    "skills": "Python, GIS basics, supervised learning",
+    "result": "A reproducible comparison, a map of errors and a sample MARS scenario that reads the predictions."
+  },
+  {
+    "id": "B2",
+    "title": "A geospatial embedding layer for MARS",
+    "question": "How can many agents query the same raster efficiently?",
+    "task": "Implement a C# layer for coordinate-based lookups. Compare direct reads with tile caching and test missing data, boundaries and coordinate transformations.",
+    "skills": "C#, unit testing, basic spatial data structures",
+    "result": "A reusable layer with tests, a small example and measurements of memory and lookup time."
+  },
+  {
+    "id": "B3",
+    "title": "Detecting logistics sites in satellite data",
+    "question": "Can a model distinguish freight facilities from other large buildings?",
+    "task": "Build a labelled sample of warehouses, retail parks and industrial sites. Classify sites using satellite features and inspect false positives in an unseen area.",
+    "skills": "Python, image or vector data, classification metrics",
+    "result": "A documented dataset, a site classifier and an error analysis showing where the model fails."
+  },
+  {
+    "id": "B4",
+    "title": "Generating MARS environments from open geodata",
+    "question": "How much manual work can be removed from scenario setup?",
+    "task": "Convert open road and building data for two neighbourhoods into MARS inputs. Check connectivity and access points, then run a small routing scenario in each area.",
+    "skills": "C# or Python, graph algorithms, GIS basics",
+    "result": "A command-line converter, validation tests and two runnable examples."
+  },
+  {
+    "id": "M1",
+    "title": "Spatial transfer learning for mobility models",
+    "question": "How much local data does a model need when it moves to a new city?",
+    "task": "Select two regions with comparable traffic counts. Compare direct transfer, local recalibration and local training. Hold out entire corridors and vary the number of local observations.",
+    "skills": "Machine learning, spatial validation, transport modelling",
+    "result": "Transfer curves, a reproducible benchmark and an analysis of which neighbourhoods benefit."
+  },
+  {
+    "id": "M2",
+    "title": "Human activity modelling with population embeddings",
+    "question": "Can area-level activity patterns improve simulated destination choices?",
+    "task": "Compare a model based on points of interest with one using population embeddings. Confirm data access first. Use aggregate mobility counts for validation and examine which individual behaviours remain unidentifiable.",
+    "skills": "Statistics, agent-based modelling, spatial data analysis",
+    "result": "Two calibrated models and an assessment of what aggregate observations can and cannot explain."
+  },
+  {
+    "id": "M3",
+    "title": "Hybrid traffic prediction with MARS",
+    "question": "When does simulation improve a statistical traffic forecast?",
+    "task": "Choose a corridor with historical counts. Compare a time-series baseline, a MARS model and a hybrid approach using geospatial features. Evaluate on later periods with and without disruptions.",
+    "skills": "Time series, Python, C# or experience with MARS",
+    "result": "A repeatable forecasting experiment with error estimates and a comparison of computational costs."
+  },
+  {
+    "id": "M4",
+    "title": "Agentic AI for simulation calibration",
+    "question": "Can an AI agent calibrate a simulation within a fixed experiment budget?",
+    "task": "Give an agent a bounded parameter space and a scoring function. Compare it with random search and Bayesian optimisation using the same number of runs. Test the chosen settings on unseen data.",
+    "skills": "Python, optimisation, LLM tool use, experimental design",
+    "result": "A calibration workflow, reproducible run logs and evidence about quality, cost and stability."
+  },
+  {
+    "id": "M5",
+    "title": "Uncertainty in predictive digital twins",
+    "question": "How reliable are the predicted effects of rerouting traffic?",
+    "task": "Use a small MARS network. Vary demand, route preferences and random seeds. Quantify their contributions to travel-time uncertainty and test whether the ranking of interventions changes.",
+    "skills": "Probability, Monte Carlo methods, sensitivity analysis",
+    "result": "An uncertainty analysis, prediction intervals and a decision rule for identifying robust interventions."
+  }
+]

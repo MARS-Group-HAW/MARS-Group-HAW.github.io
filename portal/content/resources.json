@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Start with the tutorial",
+    "url": "https://www.mars-group.org/docs/tutorial/intro/"
+  },
+  {
+    "title": "Explore the SmartOpenHamburg model",
+    "url": "https://www.mars-group.org/docs/tutorial/soh/"
+  },
+  {
+    "title": "Browse the API reference",
+    "url": "https://www.mars-group.org/docfx/index.html"
+  },
+  {
+    "title": "Find code on GitHub",
+    "url": "https://github.com/MARS-Group-HAW/"
+  }
+]

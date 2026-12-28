@@ -1,0 +1,18 @@
+{
+  "email": "thomas.clemen@haw-hamburg.de",
+  "pages": {
+    "home": "Home",
+    "research": "Research",
+    "publications": "Publications",
+    "framework": "Framework",
+    "thesis-topics": "Thesis topics",
+    "student-work": "Student work",
+    "people": "Team",
+    "contact": "Contact"
+  },
+  "mission": {
+    "name": "MARS – Multi-Agent Research and Simulation",
+    "headline": "Towards Predictive Digital Twins of Human-Environment Systems",
+    "statement": "Integrating geospatial foundation models, autonomous agents and large-scale simulation to understand, predict and improve complex real-world systems."
+  }
+}

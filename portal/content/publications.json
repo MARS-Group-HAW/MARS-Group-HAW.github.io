@@ -1,0 +1,517 @@
+[
+  {
+    "id": "wildfire",
+    "year": 2026,
+    "type": "Conference paper",
+    "title": "Multi-Agent Deep Reinforcement Learning Framework for Efficient Aerial Wildfire Fighting",
+    "authors": [
+      "Leonard Bardtke",
+      "Nabih Naeem",
+      "Nikolaos Kalliatakis",
+      "Prajwal Shiva Prakasha",
+      "Thomas Clemen"
+    ],
+    "venue": "Engineering Proceedings",
+    "areas": [
+      "agents"
+    ],
+    "doi": "10.3390/engproc2026133188",
+    "volume": "133",
+    "number": "1",
+    "pages": "188",
+    "pdf": "https://www.mdpi.com/2673-4591/133/1/188/pdf",
+    "open": true,
+    "featured": "Learning to coordinate aerial firefighting"
+  },
+  {
+    "id": "emas",
+    "year": 2026,
+    "type": "Book chapter",
+    "title": "Engineering the Next Generation of Multi-agent Systems: A Community Roadmap from EMAS 2025",
+    "authors": [
+      "Sebastian Rodriguez",
+      "Akhila Bairy",
+      "Matteo Baldoni",
+      "Patrick Benjamin",
+      "Constantin Blessing",
+      "Nicolas Brandstetter",
+      "Amit K. Chopra",
+      "Thomas Clemen",
+      "Louise A. Dennis",
+      "Ahmad Esmaeili",
+      "Lu Feng",
+      "Angelo Ferrando",
+      "Zahra Ghorrati",
+      "Victor Guillet",
+      "Önder Gürcan",
+      "Soham Hans",
+      "James Herber",
+      "Viviana Mascardi",
+      "Marcel Mauri",
+      "Jörg P. Müller",
+      "John Thangarajah",
+      "Rafał Tyl",
+      "Yi Yang"
+    ],
+    "venue": "Engineering Multi-Agent Systems, EMAS 2025",
+    "areas": [
+      "agents"
+    ],
+    "doi": "10.1007/978-3-032-18011-7_14",
+    "pages": "238–258",
+    "publisher": "Springer"
+  },
+  {
+    "id": "stocktaking",
+    "year": 2025,
+    "type": "Journal article",
+    "title": "Will AI Make Simulation Superfluous? A Subjective Stocktaking",
+    "authors": [
+      "Jochen Wittmann",
+      "Thomas Clemen"
+    ],
+    "venue": "Simulation Notes Europe",
+    "areas": [
+      "hybrid",
+      "agents"
+    ],
+    "doi": "10.11128/sne.35.sn.10742",
+    "volume": "35",
+    "number": "3",
+    "pages": "133–136",
+    "open": true,
+    "pdf": "https://www.sne-journal.org/fileadmin/user_upload_sne/SNE_Issues_OA/SNE_35_3/articles/sne.35.3.10742.sn.OA.pdf"
+  },
+  {
+    "id": "societies",
+    "year": 2025,
+    "type": "Journal article",
+    "title": "Creating artificial societies for policy decision support: a research agenda and call to action",
+    "authors": [
+      "Thomas Clemen",
+      "Andreas Tolk",
+      "Ulfia A. Clemen",
+      "Daniel Glake",
+      "Gerrit Günther"
+    ],
+    "venue": "SIMULATION",
+    "areas": [
+      "human",
+      "twins",
+      "agents"
+    ],
+    "doi": "10.1177/00375497241295765",
+    "volume": "101",
+    "number": "6",
+    "pages": "645–660",
+    "note": "First published online in 2024",
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/16754",
+    "featured": "Artificial societies for policy decisions"
+  },
+  {
+    "id": "chess",
+    "year": 2024,
+    "type": "Conference paper",
+    "title": "Multi-Agent Imitation Learning for Agent Typification: A Proof-of-Concept for Markov Games with Chess",
+    "authors": [
+      "Helen Haase",
+      "Daniel Glake",
+      "Thomas Clemen"
+    ],
+    "venue": "Annual Modeling and Simulation Conference (ANNSIM)",
+    "areas": [
+      "agents",
+      "human"
+    ],
+    "record": "https://dblp.org/rec/conf/annsim/HaaseGC24",
+    "pages": "1–12",
+    "pdf": "https://annsim.org/wp-content/uploads/2024/08/ANNSIM2024_86_Paper.pdf",
+    "open": true,
+    "doi": "10.23919/ANNSIM61499.2024.10732442"
+  },
+  {
+    "id": "malaria",
+    "year": 2024,
+    "type": "Journal article",
+    "title": "Evaluating Geospatial Data Adequacy for Integrated Risk Assessments: A Malaria Risk Use Case",
+    "authors": [
+      "Linda Petutschnig",
+      "Thomas Clemen",
+      "E. Sophia Klaußner",
+      "Ulfia Clemen",
+      "Stefan Lang"
+    ],
+    "venue": "ISPRS International Journal of Geo-Information",
+    "areas": [
+      "geo"
+    ],
+    "doi": "10.3390/ijgi13020033",
+    "volume": "13",
+    "number": "2",
+    "pages": "33",
+    "open": true
+  },
+  {
+    "id": "interactions",
+    "year": 2023,
+    "type": "Conference paper",
+    "title": "Unveiling the Dynamic Interactions between Spatial Objects: A Graph Learning Approach with Evolving Constraints",
+    "authors": [
+      "Daniel Glake",
+      "Ulfia Lenfers",
+      "Thomas Clemen",
+      "Norbert Ritter"
+    ],
+    "venue": "International Symposium on Spatial and Temporal Data (SSTD)",
+    "areas": [
+      "geo",
+      "hybrid"
+    ],
+    "doi": "10.1145/3609956.3609965",
+    "pages": "31–40",
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/16757"
+  },
+  {
+    "id": "dengue",
+    "year": 2023,
+    "type": "Conference paper",
+    "title": "Agent-Based Modeling and Simulation for Transmission Dynamics and Surveillance of Dengue: Conceptual and Design Model",
+    "authors": [
+      "Luba Pascoe",
+      "Devotha Godfrey Nyambo",
+      "Karen L. Bradshaw",
+      "Thomas Clemen"
+    ],
+    "venue": "IEEE AFRICON",
+    "areas": [
+      "human"
+    ],
+    "pages": "1–6",
+    "record": "https://dblp.org/rec/conf/africon/PascoeNBC23",
+    "doi": "10.1109/AFRICON55910.2023.10293299"
+  },
+  {
+    "id": "movement",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "Toward a Movement Paradigm for Artificial Human Agents",
+    "authors": [
+      "Thomas Clemen",
+      "Nima Ahmady-Moghaddam",
+      "Daniel Glake",
+      "Ulfia Annette Lenfers",
+      "Florian J. Ocker",
+      "Daniel Osterholz",
+      "Jonathan Ströbele"
+    ],
+    "venue": "Annual Modeling and Simulation Conference (ANNSIM)",
+    "areas": [
+      "human"
+    ],
+    "doi": "10.23919/ANNSIM55834.2022.9859271",
+    "pages": "176–187"
+  },
+  {
+    "id": "trajectory",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "Spatio-temporal Trajectory Learning using Simulation Systems",
+    "authors": [
+      "Daniel Glake",
+      "Fabian Panse",
+      "Ulfia Lenfers",
+      "Thomas Clemen",
+      "Norbert Ritter"
+    ],
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "areas": [
+      "hybrid",
+      "geo"
+    ],
+    "doi": "10.1145/3511808.3557457",
+    "pages": "592–602",
+    "record": "https://dblp.org/rec/conf/cikm/GlakePLCR22"
+  },
+  {
+    "id": "partitioning",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "Adaptive Partitioning for Distributed Multi-Agent Simulations",
+    "authors": [
+      "Daniel Glake",
+      "Florian Ocker",
+      "Ulfia Lenfers",
+      "Thomas Clemen"
+    ],
+    "venue": "ACM SIGSIM-PADS",
+    "areas": [
+      "twins"
+    ],
+    "doi": "10.1145/3518997.3531021",
+    "pages": "13–24"
+  },
+  {
+    "id": "savanna",
+    "year": 2022,
+    "type": "Journal article",
+    "title": "Modeling the Future Tree Distribution in a South African Savanna Ecosystem: An Agent-Based Model Approach",
+    "authors": [
+      "Ulfia A. Lenfers",
+      "Nima Ahmady-Moghaddam",
+      "Daniel Glake",
+      "Florian Ocker",
+      "Julius Weyl",
+      "Thomas Clemen"
+    ],
+    "venue": "Land",
+    "areas": [
+      "geo",
+      "hybrid"
+    ],
+    "doi": "10.3390/land11050619",
+    "volume": "11",
+    "number": "5",
+    "pages": "619",
+    "open": true,
+    "pdf": "https://reposit.haw-hamburg.de/bitstream/20.500.12738/12982/1/land-11-00619.pdf"
+  },
+  {
+    "id": "nahverkehr",
+    "year": 2022,
+    "type": "Book chapter",
+    "title": "Ein digitaler Zwilling des Hamburger Verkehrsgeschehens als Analysetool für epidemiologische Fragestellungen am Beispiel der Verbreitung von Viren über den öffentlichen Nahverkehr",
+    "authors": [
+      "Ulfia Annette Lenfers",
+      "Nima Ahmady-Moghaddam",
+      "Thomas Clemen"
+    ],
+    "venue": "Nachhaltige StadtGesundheit Hamburg II",
+    "areas": [
+      "twins",
+      "human"
+    ],
+    "publisher": "oekom",
+    "isbn": "978-3-96238-390-9",
+    "pdf": "https://pub.uni-bielefeld.de/download/2986162/2986209/9783962389512.pdf#page=173",
+    "open": true
+  },
+  {
+    "id": "smarter-cities",
+    "year": 2021,
+    "type": "Conference paper",
+    "title": "Multi-Agent Systems and Digital Twins for Smarter Cities",
+    "authors": [
+      "Thomas Clemen",
+      "Nima Ahmady-Moghaddam",
+      "Ulfia A. Lenfers",
+      "Florian Ocker",
+      "Daniel Osterholz",
+      "Jonathan Ströbele",
+      "Daniel Glake"
+    ],
+    "venue": "ACM SIGSIM-PADS",
+    "areas": [
+      "twins",
+      "human"
+    ],
+    "doi": "10.1145/3437959.3459254",
+    "pages": "45–55",
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/12933"
+  },
+  {
+    "id": "sensors",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "Improving Model Predictions—Integration of Real-Time Sensor Data into a Running Simulation of an Agent-Based Model",
+    "authors": [
+      "Ulfia A. Lenfers",
+      "Nima Ahmady-Moghaddam",
+      "Daniel Glake",
+      "Florian Ocker",
+      "Daniel Osterholz",
+      "Jonathan Ströbele",
+      "Thomas Clemen"
+    ],
+    "venue": "Sustainability",
+    "areas": [
+      "twins",
+      "hybrid"
+    ],
+    "doi": "10.3390/su13137000",
+    "volume": "13",
+    "number": "13",
+    "pages": "7000",
+    "open": true,
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/11730",
+    "featured": "Updating a simulation with real-time observations"
+  },
+  {
+    "id": "kellinghusen",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "Incorporating Multi-Modal Travel Planning into an Agent-Based Model: A Case Study at the Train Station Kellinghusenstraße in Hamburg",
+    "authors": [
+      "Ulfia Annette Lenfers",
+      "Nima Ahmady-Moghaddam",
+      "Daniel Glake",
+      "Florian Ocker",
+      "Jonathan Ströbele",
+      "Thomas Clemen"
+    ],
+    "venue": "Land",
+    "areas": [
+      "human",
+      "geo",
+      "twins"
+    ],
+    "doi": "10.3390/land10111179",
+    "open": true,
+    "volume": "10",
+    "number": "11",
+    "pages": "1179",
+    "dataset": "https://doi.org/10.48441/41201.467",
+    "code": "https://git.haw-hamburg.de/mars/model-deployments/-/tree/master/SOHKellinghusenBox",
+    "project": "https://www.mars-group.org/docs/tutorial/soh/"
+  },
+  {
+    "id": "elephants",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "A cross-scale modeling framework for decision support on elephant management in Kruger National Park, South Africa",
+    "authors": [
+      "Thomas Clemen",
+      "Ulfia A. Lenfers",
+      "Janus Dybulla",
+      "Sam M. Ferreira",
+      "Greg A. Kiker",
+      "Carola Martens",
+      "Simon Scheiter"
+    ],
+    "venue": "Ecological Informatics",
+    "areas": [
+      "geo",
+      "hybrid"
+    ],
+    "doi": "10.1016/j.ecoinf.2021.101266",
+    "volume": "62",
+    "pages": "101266"
+  },
+  {
+    "id": "data",
+    "year": 2021,
+    "type": "Conference paper",
+    "title": "Data Management in Multi-Agent Simulation Systems",
+    "authors": [
+      "Daniel Glake",
+      "Fabian Panse",
+      "Norbert Ritter",
+      "Thomas Clemen",
+      "Ulfia Lenfers"
+    ],
+    "venue": "Datenbanksysteme für Business, Technologie und Web (BTW)",
+    "areas": [
+      "twins"
+    ],
+    "doi": "10.18420/BTW2021-22",
+    "open": true,
+    "pages": "423–436"
+  },
+  {
+    "id": "spatiotemporal",
+    "year": 2020,
+    "type": "Conference paper",
+    "title": "Utilizing Spatio-Temporal Data in Multi-Agent Simulation",
+    "authors": [
+      "Daniel Glake",
+      "Norbert Ritter",
+      "Thomas Clemen"
+    ],
+    "venue": "Winter Simulation Conference",
+    "areas": [
+      "geo",
+      "twins"
+    ],
+    "doi": "10.1109/WSC48552.2020.9384124",
+    "open": true,
+    "pdf": "https://www.informs-sim.org/wsc20papers/020.pdf",
+    "pages": "242–253"
+  },
+  {
+    "id": "traffic",
+    "year": 2019,
+    "type": "Conference paper",
+    "title": "Large-scale traffic simulation for smart city planning with MARS",
+    "authors": [
+      "Julius Weyl",
+      "Ulfia A. Lenfers",
+      "Thomas Clemen",
+      "Daniel Glake",
+      "Fabian Panse",
+      "Norbert Ritter"
+    ],
+    "venue": "Summer Simulation Conference",
+    "areas": [
+      "human",
+      "twins"
+    ],
+    "doi": "10.5555/3374138.3374140",
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/4484"
+  },
+  {
+    "id": "visualization",
+    "year": 2017,
+    "type": "Conference paper",
+    "title": "An output and 3D visualization concept for the MSaaS system MARS",
+    "authors": [
+      "Jan Dalski",
+      "Christian Hüning",
+      "Thomas Clemen"
+    ],
+    "venue": "SpringSim (ADS)",
+    "areas": [
+      "twins"
+    ],
+    "record": "https://dblp.org/rec/conf/springsim/DalskiHC17"
+  },
+  {
+    "id": "transformation",
+    "year": 2017,
+    "type": "Conference paper",
+    "title": "Modeling through model transformation with MARS 2.0",
+    "authors": [
+      "Daniel Glake",
+      "Julius Weyl",
+      "Carolin Dohmen",
+      "Christian Hüning",
+      "Thomas Clemen"
+    ],
+    "venue": "SpringSim (ADS)",
+    "areas": [
+      "twins"
+    ],
+    "record": "https://dblp.org/rec/conf/springsim/GlakeWDHC17"
+  },
+  {
+    "id": "service",
+    "year": 2016,
+    "type": "Conference paper",
+    "title": "Modeling & Simulation as a Service with the Massive Multi-Agent System MARS",
+    "authors": [
+      "Christian Hüning",
+      "Mitja Adebahr",
+      "Thomas Clemen",
+      "Jan Dalski",
+      "Ulfia Lenfers",
+      "Janus Dybulla",
+      "Lukas Grundmann",
+      "Gregory A. Kiker"
+    ],
+    "venue": "Spring Simulation Multi-Conference",
+    "areas": [
+      "twins"
+    ],
+    "record": "https://reposit.haw-hamburg.de/handle/20.500.12738/4179",
+    "pdf": "https://www.sce.carleton.ca/faculty/wainer/papers/ADS_01.pdf",
+    "open": true
+  }
+]

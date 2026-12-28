@@ -84,117 +84,27 @@ const config = {
         logo: {
           alt: 'MARS GROUP Logo',
           src: 'img/MARS GROUP Icon.png',
+          href: 'pathname:///index.html',
         },
         items: [
-          {
-            type: 'doc',
-            docId: 'tutorial/intro',
-            position: 'left',
-            label: 'Docs',
-          },
-          {
-            type: 'doc',
-            docId: 'api/index',
-            position: 'left',
-            label: 'API',
-          },
-
-          {to: '/blog', label: 'Blog', position: 'left'},
-
-          {to: '/team', label: 'Team', position: 'left'},
-          /*{to: '/student', label: 'For Students', position: 'left'},
-          {to: '/publications', label: 'Publications', position: 'left'},*/
-          {to: '/student', label: 'Offers for theses', position: 'left'},
-          {
-            to: '/projects',
-            label: 'Projects',
-            position: 'left',
-            type: 'dropdown',
-            items: [
-              {
-                label: 'ESIDA',
-                to:'/projects/esida'
-              },
-              {
-                label: 'SOHH',
-                to:'/projects/smartopenhamburg'
-              },
-              {
-                label: 'EMSAfrica',
-                to:'/projects/emsafrica'
-              }              
-            ]
-          },
-          {
-            type: 'dropdown',
-            label: 'Student Work',
-            position: 'left',
-            items: [
-              {
-                label: 'Theses',
-                to:'/student-work/theses'
-              },
-              {
-                label: 'Posters',
-                to:'/student-work/posters'
-              }
-            ],
-          },
-          {
-            href: 'https://github.com/MARS-Group-HAW/',
-            label: 'GitHub',
-            position: 'right',
-          },
+          {href: 'pathname:///research/', label: 'Research', position: 'left'},
+          {href: 'pathname:///publications/', label: 'Publications', position: 'left'},
+          {href: 'pathname:///framework/', label: 'Framework', position: 'left'},
+          {href: 'pathname:///thesis-topics/', label: 'Thesis topics', position: 'left'},
+          {href: 'pathname:///student-work/', label: 'Student work', position: 'left'},
+          {href: 'pathname:///people/', label: 'Team', position: 'left'},
+          {href: 'pathname:///contact/', label: 'Contact', position: 'right'},
         ],
       },
       footer: {
         style: 'dark',
         links: [
-          {
-            title: 'MARS Framework',
-            items: [
-              {
-                label: 'Tutorial',
-                to: '/docs/tutorial/intro',
-              },
-              {
-                label: 'API',
-                href: 'pathname:///docfx/index.html',
-              },
-            ],
-          },
-          {
-            title: 'Community',
-            items: [
-              {
-                label: 'Twitter',
-                href: 'https://twitter.com/mars_group_haw',
-              },
-              {
-                label: 'YouTube',
-                href: 'https://www.youtube.com/@marsgroup5456'
-              }
-            ],
-          },
-          {
-            title: 'More',
-            items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/MARS-Group-HAW/',
-              },
-              {
-                label: 'Imprint',
-                href: '/imprint',
-              },
-            ],
-          },
+          {label: 'Tutorial', to: '/docs/tutorial/intro'},
+          {label: 'API', href: 'pathname:///docfx/index.html'},
+          {label: 'GitHub', href: 'https://github.com/MARS-Group-HAW/'},
+          {label: 'Imprint', to: '/imprint'},
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} MARS Group. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} MARS Group.`,
       },
       prism: {
         theme: lightCodeTheme,

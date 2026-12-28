@@ -1,0 +1,37 @@
+[
+  {
+    "label": "Geospatial foundation models",
+    "title": "What can a satellite tell us about freight demand?",
+    "text": "Test whether satellite embeddings improve estimates beyond road maps and land-use records, especially in districts with few traffic sensors.",
+    "topic": "B3",
+    "id": "geo"
+  },
+  {
+    "label": "Human behaviour",
+    "title": "Which decisions explain the patterns we observe?",
+    "text": "Different individual choices can produce the same traffic counts. Compare alternative behavioural rules against independent observations before using them to predict responses to an intervention.",
+    "topic": "M2",
+    "id": "human"
+  },
+  {
+    "label": "Hybrid prediction",
+    "title": "When does simulating agents improve a forecast?",
+    "text": "Combine statistical forecasts with simulated decisions. Test whether modelling interactions improves predictions during disruptions, when past traffic patterns may be less informative.",
+    "topic": "M3",
+    "id": "hybrid"
+  },
+  {
+    "label": "Adaptive digital twins",
+    "title": "When should the twin change its predictions?",
+    "text": "Update the simulation as sensor readings arrive. Track uncertainty to identify when new evidence changes the preferred intervention and when it is too weak to justify a change.",
+    "topic": "M5",
+    "id": "twins"
+  },
+  {
+    "label": "Agentic AI",
+    "title": "Can an AI agent run a reproducible experiment?",
+    "text": "Give an AI agent the task of planning and calibrating simulation runs. Compare its results with conventional optimisation under the same budget. Ask an independent researcher to reproduce its choices from the experiment log.",
+    "topic": "M4",
+    "id": "agents"
+  }
+]

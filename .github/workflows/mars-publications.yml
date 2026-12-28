@@ -1,0 +1,58 @@
+name: Review MARS publications
+on:
+  schedule:
+    - cron: '17 6 1 * *'
+  workflow_dispatch:
+    inputs:
+      doi:
+        description: Optional DOI to look up instead of scanning profiles
+        required: false
+        type: string
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: mars-publication-discovery
+jobs:
+  discover:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check publication tools
+        run: |
+          python3 -B portal/test_discovery.py
+          node portal/test.cjs
+      - name: Collect candidates
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          DOI: ${{ inputs.doi }}
+        run: |
+          if [ -n "$DOI" ]; then
+            python3 portal/discover.py "$DOI"
+          else
+            python3 portal/discover.py
+          fi
+      - name: Open a draft for human review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- portal/review.json && exit 0
+          open=$(gh pr list --state open --base main --json headRefName --jq '[.[] | select(.headRefName | startswith("review/mars-pubs-"))] | length')
+          if [ "$open" != 0 ]; then
+            echo "::warning::An earlier review is open. Complete it and rerun discovery."
+            exit 0
+          fi
+          branch="review/mars-pubs-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add portal/review.json
+          git commit -m "Collect publication candidates for editorial review"
+          git push origin "$branch"
+          gh pr create --draft --base main --head "$branch" \
+            --title "Review newly discovered MARS publications" \
+            --body "Check attribution, dates, types and links in portal/review.json. Set decision to approved and assign areas only for verified MARS work. Mark other entries rejected or leave pending. Run node portal/test.cjs before merging. See portal/README.md."
