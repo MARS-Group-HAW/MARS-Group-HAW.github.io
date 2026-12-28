@@ -1,0 +1,53 @@
+{
+  "Thomas Clemen": {
+    "orcid": "0000-0002-8200-5141",
+    "dblp": "183/8239",
+    "discover": true
+  },
+  "Daniel Glake": {
+    "orcid": "0000-0003-4575-9267",
+    "dblp": "210/8175",
+    "discover": true
+  },
+  "Ulfia A. Clemen": {
+    "orcid": "0000-0002-4425-7241",
+    "aliases": [
+      "Ulfia Lenfers",
+      "Ulfia Annette Lenfers",
+      "Ulfia A. Lenfers",
+      "Ulfia A Clemen",
+      "Ulfia Clemen"
+    ],
+    "discover": true
+  },
+  "Jonathan Ströbele": {
+    "orcid": "0000-0002-9757-8030"
+  },
+  "Gerrit Günther": {
+    "orcid": "0000-0002-9930-2708"
+  },
+  "Nima Ahmady-Moghaddam": {
+    "orcid": "0000-0002-9946-1469"
+  },
+  "Greg Kiker": {
+    "aliases": [
+      "Greg A. Kiker",
+      "Gregory A. Kiker"
+    ]
+  },
+  "Florian Ocker": {
+    "aliases": [
+      "Florian J. Ocker"
+    ]
+  },
+  "Devotha Nyambo": {
+    "aliases": [
+      "Devotha Godfrey Nyambo"
+    ]
+  },
+  "Karen Bradshaw": {
+    "aliases": [
+      "Karen L. Bradshaw"
+    ]
+  }
+}

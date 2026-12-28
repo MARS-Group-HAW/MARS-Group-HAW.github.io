@@ -1,6 +1,8 @@
-# MARS Website
+# MARS website
 
-The MARS website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator. The website contains information about the MARS Group (team page, blog posts, etc.) and the MARS Framework (API documentation and developer documentation).
+Edit the [research website](portal/README.md) in `portal/content/`. Run `yarn build` for the integrated GitHub Pages output. The documentation-only development server shows the legacy home page. Use the linked portal preview instructions for the research pages.
+
+## Documentation and legacy pages
 
 ## Setting up a local development server
 
