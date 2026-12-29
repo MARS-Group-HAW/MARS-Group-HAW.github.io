@@ -83,5 +83,21 @@ module.exports = ({data, read, escape:e}) => {
     <div class="bibbar"><span id="results" role="status">${papers.length} publications</span><button hidden class="link" id="exportBib">Download BibTeX ↓</button></div>
     <div id="papers">${papers.map(entry).join('\n')}</div>
     <small>Open access and resource filters only include verified links or access information. Publication years follow the issue or proceedings where available.</small>`;
-  return {library,picks,profile,areaLink:r=>link(query('area',r.id),'Related publications →')};
+  function projectPapers(slug, group) {
+    return papers.filter(p => p.projects?.[slug]?.group === group).map(p => {
+      const note = p.projects[slug].contribution;
+      assert(note, 'Missing contribution for ' + p.id);
+      const urls = {DOI:p.doi && 'https://doi.org/'+p.doi, PDF:p.pdf, Dataset:p.dataset, Code:p.code, Record:p.record};
+      const links = Object.entries(urls).filter(([,url])=>url).map(([label,url])=>link(url,label));
+      return `<article class="soh-paper" id="study-${p.id}">
+        <div class="num">${p.year} · ${e(p.venue)}</div>
+        <h3><a href="/publications/#paper-${p.id}">${e(p.title)}</a></h3>
+        <p class="small">${e(p.authors.join(', '))}</p>
+        <p>${e(note)}</p>
+        <div class="profiles">${links.join(' ')} ${link(page+'#paper-'+p.id,'Full citation')}</div>
+        <details><summary>BibTeX</summary><pre>${e(bib(p))}</pre></details>
+      </article>`;
+    }).join('\n');
+  }
+  return {library,picks,profile,projectPapers,areaLink:r=>link(query('area',r.id),'Related publications →')};
 };

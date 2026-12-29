@@ -49,26 +49,26 @@
   },
   {
     "id": "M3",
-    "title": "Hybrid traffic prediction with MARS",
-    "question": "When does simulation improve a statistical traffic forecast?",
-    "task": "Choose a corridor with historical counts. Compare a time-series baseline, a MARS model and a hybrid approach using geospatial features. Evaluate on later periods with and without disruptions.",
-    "skills": "Time series, Python, C# or experience with MARS",
-    "result": "A repeatable forecasting experiment with error estimates and a comparison of computational costs."
+    "title": "Reusing MARS scheduling models for regional logistics",
+    "question": "How much of an activity scheduler can be reused for delivery planning?",
+    "task": "Extract scheduling logic from a small mobility scenario. Adapt it to parcel delivery in one region using synthetic orders and delivery windows. Compare it with a purpose-built scheduler on the same instances.",
+    "skills": "C#, agent-based simulation, software testing",
+    "result": "A reusable component, two executable scenarios and a comparison of code changes, effort and missed delivery windows."
   },
   {
     "id": "M4",
-    "title": "Agentic AI for simulation calibration",
-    "question": "Can an AI agent calibrate a simulation within a fixed experiment budget?",
-    "task": "Give an agent a bounded parameter space and a scoring function. Compare it with random search and Bayesian optimisation using the same number of runs. Test the chosen settings on unseen data.",
-    "skills": "Python, optimisation, LLM tool use, experimental design",
-    "result": "A calibration workflow, reproducible run logs and evidence about quality, cost and stability."
+    "title": "AI-assisted configuration of regional MARS models",
+    "question": "Can an AI agent reduce the effort needed to adapt a model to new regional data?",
+    "task": "Prepare two open datasets with different schemas. Give an agent a documented input specification and require a mapping, explicit uncertainties and a validation log. Compare with a manual workflow using a reviewed reference mapping.",
+    "skills": "Python, LLM tool use, geospatial data validation",
+    "result": "A reproducible prototype and measurements of mapping accuracy, review time and unresolved errors."
   },
   {
     "id": "M5",
-    "title": "Uncertainty in predictive digital twins",
-    "question": "How reliable are the predicted effects of rerouting traffic?",
-    "task": "Use a small MARS network. Vary demand, route preferences and random seeds. Quantify their contributions to travel-time uncertainty and test whether the ranking of interventions changes.",
+    "title": "Robust regional planning for emergency shelters",
+    "question": "Which shelter allocations remain effective when local demand and capacity are uncertain?",
+    "task": "Use a small synthetic region. Compare two allocation rules under different demand patterns and shelter capacities. Measure the share of households without access and identify when the ranking changes.",
     "skills": "Probability, Monte Carlo methods, sensitivity analysis",
-    "result": "An uncertainty analysis, prediction intervals and a decision rule for identifying robust interventions."
+    "result": "A reproducible sensitivity analysis and a decision rule for choosing a robust allocation."
   }
 ]

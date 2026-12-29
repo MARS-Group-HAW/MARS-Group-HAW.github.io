@@ -20,10 +20,30 @@ try {
       assert(fs.existsSync(path.join(out,url.split(/[?#]/)[0],url.endsWith('/')?'index.html':'')),url);
     }
   }
+  const question = require('./content/site.json').mission.question;
+  assert(question && question.endsWith('?'));
+  const hero = read('').split('<div class="controls">')[0];
+  assert(hero.includes('<h1>') && hero.includes('<p>'+question+'</p>'));
+  assert(read('research').includes('<p>'+question+'</p>'));
+  const project = read('projects/smartopenhamburg');
+  for (const page of ['', 'research', 'framework']) assert(read(page).includes('href="/projects/smartopenhamburg/"'));
+  assert(project.includes('id="transfer"') && !/{{[a-zA-Z0-9_][a-zA-Z0-9_]*}}/.test(project));
+  for (const [,url] of project.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    const [route,anchor] = url.split('#');
+    assert(fs.existsSync(path.join(out,route)),url);
+    if(anchor) assert(read(route).includes('id="'+anchor+'"'),url);
+  }
   const review = require('./review.json');
   const pubs = require('./content/publications.json').concat(review.filter(p=>p.decision==='approved'));
   for(const p of review.filter(p=>p.decision!=='approved')) assert(!read('publications').includes('id="paper-'+p.id+'"'));
   const catalogue = read('publications');
+  for(const [,anchor] of project.matchAll(/href="#([^"]+)"/g)) assert(project.includes('id="'+anchor+'"'),anchor);
+  for(const p of pubs.filter(p=>p.projects?.smartopenhamburg)) {
+    assert.equal(project.split('id="study-'+p.id+'"').length,2,p.id);
+    assert(project.includes('/publications/#paper-'+p.id));
+  }
+  for(const file of require('./content/project-work.json').smartopenhamburg) assert(project.includes('/'+file+'"'),file);
+  assert.equal((project.match(/<pre>@/g)||[]).length,pubs.filter(p=>p.projects?.smartopenhamburg).length);
   for(const item of pubs) {
     assert(catalogue.includes('id="paper-'+item.id+'"'));
     if(item.featured) assert(read('').includes('/publications/#paper-'+item.id));

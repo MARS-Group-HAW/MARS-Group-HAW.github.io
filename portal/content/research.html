@@ -1,10 +1,11 @@
 <div class="tag">Research agenda</div>
 <h1>{{headline}}</h1>
-<p class="intro">What happens when people act on a forecast? Our goal is to connect observations of the physical world with models of individual decisions, then test the resulting predictions against real events.</p>
+<div class="mission-question"><h2>Our central research question</h2><p>{{question}}</p></div>
+<p class="intro">We want researchers to reuse agent-based models across regions and applications with less manual effort. We study how geospatial foundation models can describe local conditions and how AI agents can help researchers adapt and validate simulations.</p>
 <section class="foundation">
   <div class="tag">What we build on</div>
   <h2>From individual choices to city traffic</h2>
-  <p>The MARS Framework lets us model individual agents in a shared spatial environment. In SmartOpenHamburg, simulated residents follow daily schedules and travel across several transport networks. This gives us a starting point for studying how the decisions of many travellers change conditions for everyone else.</p>
+  <p>The MARS Framework lets us model individual agents in a shared spatial environment. In <a href="/projects/smartopenhamburg/"><u>SmartOpenHamburg</u></a>, simulated residents follow daily schedules and travel across several transport networks. This gives us a starting point for studying how the decisions of many travellers change conditions for everyone else.</p>
   <a class="link" href="/framework/">Explore the framework and mobility model →</a>
 </section>
 <section class="agenda">
@@ -13,14 +14,14 @@
   <div class="areas">{{research}}</div>
 </section>
 <aside id="hamburg" class="feature">
-  <div class="tag">Proposed pilot · Port of Hamburg</div>
-  <h2>One closure, three responses</h2>
-  <p>A road near the port closes. What happens to delivery windows if dispatchers follow a common detour, let drivers choose routes independently or stagger departures?</p>
-  <h3>Reconstruct a disruption</h3>
-  <p>We would combine road maps, time-stamped closures and traffic counts. Annual AlphaEarth Foundations embeddings could describe the surrounding land use. Operational records would establish when the road closed and how long deliveries took.</p>
-  <h3>Measure what each model adds</h3>
-  <p>Compare a statistical forecast with two MARS simulations, one with satellite features and one without. Reserve entire corridors and later events for testing. Measure arrival-time error, missed delivery windows and the reliability of prediction intervals.</p>
-  <h3>Test transfer to a second port</h3>
-  <p>How much local data would it take to reproduce the result elsewhere? A comparison with a Canadian port could reveal which behavioural assumptions travel well and which need local calibration.</p>
-  <a class="link" href="/contact/">Discuss a research collaboration →</a>
+  <div class="tag">Proposed experiment · Model transfer</div>
+  <h2>Change the region, then change the task</h2>
+  <p>Suppose a regional partner wants to compare delivery strategies for essential supplies. Which parts of Hamburg’s mobility model could their team reuse?</p>
+  <h3>First, change the region</h3>
+  <p>Keep the mobility task fixed. Replace Hamburg’s network and activity locations with local data. Compare a map-only setup with one that also uses satellite embeddings. Check simulated activity patterns against observations withheld from calibration.</p>
+  <h3>Then, change the application</h3>
+  <p>In the same region, adapt the scheduling component for deliveries. Introduce depots, vehicle capacities and delivery windows. Compare an expert configuration with one prepared by an AI agent and reviewed by the same team.</p>
+  <h3>Measure the cost of reuse</h3>
+  <p>Record expert hours, local data requirements and changes to code. Compare the results with an independently built local model using the same validation criteria. Document where reuse fails and why.</p>
+  <a class="link" href="/projects/smartopenhamburg/#applications">Explore potential applications →</a>
 </aside>

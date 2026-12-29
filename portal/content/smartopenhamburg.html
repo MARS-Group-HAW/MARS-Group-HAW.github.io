@@ -1,0 +1,119 @@
+<div class="tag">Flagship project · Hamburg as a reference model</div>
+<h1>SmartOpen<wbr><em>Hamburg</em></h1>
+<div class="soh-grid">
+  <div>
+    <h2>From Hamburg to other cities and regions</h2>
+    <p>How much of a simulation can we reuse when the place or the task changes? We aim to turn components of Hamburg’s mobility model into reusable base models. AI agents would help adapt them to local conditions using geospatial foundation models.</p>
+    <div class="actions"><a class="btn primary" href="#applications">Explore applications ↓</a><a class="btn" href="#papers">Publications ↓</a></div>
+  </div>
+  <div class="soh-stack">
+    <div class="num">Proposed transfer process</div>
+    <ol>
+      <li><b>Reuse</b>Agent behaviours, schedules and network logic</li>
+      <li><b>Localise</b>Regional maps, satellite features and local rules</li>
+      <li><b>Adapt</b>AI-assisted configuration and expert review</li>
+      <li><b>Validate</b>Independent observations from the new region</li>
+    </ol>
+  </div>
+</div>
+<section id="agenda">
+  <div class="tag">Research agenda</div>
+  <h2>What can we carry over from Hamburg?</h2>
+  <div class="grid">
+    <article><div class="num">01 / Reusable base models</div><h3>Separate rules from places</h3><p>A traveller and a delivery driver both visit places in sequence. Can they share scheduling and movement logic while each follows different constraints? We want to isolate reusable components and document their assumptions.</p><a class="link" href="/thesis-topics/#M3">Master’s topic M3 →</a></article>
+    <article><div class="num">02 / Geospatial foundation models</div><h3>Describe a new region</h3><p>We plan to test whether representations from models such as AlphaEarth Foundations help identify comparable land uses across regions. Local maps and observations would help check those matches.</p><a class="link" href="/thesis-topics/#B1">Bachelor’s topic B1 →</a></article>
+    <article><div class="num">03 / Agentic AI</div><h3>Support the modeller</h3><p>An AI agent could map local data fields, flag missing inputs and propose a configuration. Researchers would review assumptions, approve changes and compare runs with an independently configured model.</p><a class="link" href="/thesis-topics/#M4">Master’s topic M4 →</a></article>
+  </div>
+</section>
+<section class="soh-grid" id="applications">
+  <div><div class="tag">Potential applications</div>
+    <h2>One base model, different decisions</h2>
+    <p>These are candidate studies. Each asks which parts of the model can be reused and what domain experts would need to supply.</p>
+    <a class="link" href="/research/#hamburg">How we would measure transfer →</a>
+  </div>
+  <div class="soh-domains">
+    <details open><summary>Logistics</summary><p>Can a new distribution centre serve rural communities within delivery windows? Reuse the transport network and scheduling logic, then add depot locations, fleet capacities and order data.</p></details>
+    <details><summary>Disaster management</summary><p>How could a region allocate temporary shelters during flooding? Combine household activity models with local flood scenarios, accessibility needs and shelter capacities.</p></details>
+    <details><summary>Critical infrastructure (KRITIS)</summary><p>How could essential care continue during a prolonged power outage? Model service areas and dependencies, then compare continuity plans with regional operators.</p></details>
+    <details><summary>National security</summary><p>How could neighbouring regions coordinate civilian supplies during a prolonged emergency? Test mutual aid arrangements using synthetic demand and aggregate capacities.</p></details>
+  </div>
+</section>
+<section class="soh-grid">
+  <div><div class="tag">The existing model</div><h2>One city, many schedules</h2></div>
+  <div><p>Developed with the City of Hamburg, SmartOpenHamburg uses the MARS Framework to simulate daily travel. Individual agents move between activities on connected walking, cycling, road and public transport networks. A change to one leg can affect the rest of the day.</p>
+  <a class="link" href="/framework/">How the MARS Framework works →</a></div>
+</section>
+<details class="soh-example"><summary>Inside the Hamburg model · A journey via Kellinghusenstraße</summary>
+<div class="soh-grid">  <figure>
+    <svg viewBox="0 0 510 308" role="img" aria-label="Two illustrative paths from home converge at Kellinghusenstraße and share the same train to work.">
+      <defs><pattern id="blocks" width="56" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-21)"><rect width="50" height="38" rx="4" fill="#17375e"/></pattern></defs>
+      <rect width="510" height="308" fill="url(#blocks)"/>
+      <path d="M398 -30Q284 26 345 106T290 215T280 340" fill="none" stroke="#286093" stroke-width="24"/>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7">
+        <path d="M46 164L134 76H221L280 135" stroke="#ffc365" stroke-dasharray="2 13"/>
+        <path d="M46 164L105 223H192L280 135" stroke="#54e2cf"/>
+        <path d="M280 135H378L462 219" stroke="#98bcff"/>
+      </g>
+      <g fill="#fff" stroke="#0c2142" stroke-width="4"><circle cx="46" cy="164" r="10"/><circle cx="280" cy="135" r="13"/><circle cx="462" cy="219" r="10"/></g>
+      <g fill="white" font-size="16" font-family="Arial,sans-serif" font-weight="bold">
+        <text x="20" y="139">Home</text><text x="136" y="56" fill="#ffc365">Walk</text>
+        <text x="103" y="253" fill="#54e2cf">Bike</text><text x="266" y="105">Kellinghusenstraße</text>
+        <text x="311" y="164" fill="#98bcff">U-Bahn</text><text x="437" y="250">Work</text>
+      </g>
+    </svg>
+    <figcaption>Journey schematic · Hamburg, Germany · Not to scale</figcaption>
+  </figure><p>This teaching example illustrates how the timing of one activity constrains the next. The same scheduling principle could apply to a shipment meeting a departure window.</p></div>
+<section class="soh-grid" id="transfer">
+  <div><div class="tag">Interactive example · Kellinghusenstraße</div>
+    <h2>Which train can you catch?</h2>
+    <p>Leave home at 08:00. Walking takes 12 minutes. Cycling takes 7 minutes, including parking. Both routes need another 2 minutes to reach the platform. Trains leave from 08:00 at the selected interval. The ride takes 10 minutes.</p>
+    <p class="small">Illustration only · Invented times, no simulation data. The example uses a simplified timetable and assumes immediate boarding.</p>
+  </div>
+  <div class="soh-tool" hidden>
+    <label for="interval">Minutes between trains</label>
+    <select id="interval"><option>5</option><option selected>10</option><option>15</option></select>
+    <table><thead><tr><th>Trip</th><th>Walk</th><th>Bike</th></tr></thead>
+    <tbody id="times"></tbody></table>
+    <p id="outcome" aria-live="polite"></p>
+  </div>
+  <noscript>With trains every ten minutes, the cyclist catches the 08:10 train and the walker catches the 08:20. With a fifteen-minute interval, both catch the 08:15.</noscript>
+</section>
+</details>
+<section id="contributions">
+  <div class="tag">Scientific contributions</div>
+  <h2>From city traffic to reusable models</h2>
+  <ol class="soh-line">
+    <li><a href="#study-traffic"><b>2019</b>Traffic at city scale</a></li>
+    <li><a href="#study-smarter-cities"><b>2021</b>Urban digital twins</a></li>
+    <li><a href="#study-kellinghusen"><b>2021</b>Multimodal journeys</a></li>
+    <li><a href="#study-nahverkehr"><b>2022</b>Public health</a></li>
+    <li><a href="#agenda"><b>Proposed</b>Model transfer</a></li>
+  </ol>
+</section>
+<section id="papers">
+  <div class="tag">Research publications</div>
+  <h2>SmartOpenHamburg publications</h2>
+  <div class="soh-papers">{{sohPapers}}</div>
+  <h2>Related research</h2>
+  <div class="soh-papers">{{sohRelated}}</div>
+  <a class="link" href="/publications/">Search all MARS publications →</a>
+</section>
+<section id="student-research">
+  <div class="tag">Student research</div>
+  <h2>Related theses and posters</h2>
+  <p>These student projects explore mobility at different scales, from traffic lights in Hamburg to freight routes across Germany.</p>
+  <div class="soh-works">{{sohStudents}}</div>
+  <a class="link" href="/student-work/">Browse the full student archive →</a>
+</section>
+<section class="soh-grid">
+  <div><div class="tag">Open science &amp; collaboration</div>
+    <h2>Bring a region and a research question</h2>
+    <p>Which decisions should a model support in your region? We welcome partners who can provide local expertise, a comparison case and observations for independent validation.</p>
+  </div>
+  <div class="resources">
+    <a href="https://github.com/MARS-Group-HAW/model-soh">Model source code</a>
+    <a href="https://www.mars-group.org/docs/tutorial/soh/scenarios/">Simulation scenarios</a>
+    <a href="/thesis-topics/">Available thesis topics</a>
+    <a href="mailto:Ulfia.Clemen@haw-hamburg.de">Project contact · Dr. Ulfia Clemen</a>
+  </div>
+</section>

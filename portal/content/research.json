@@ -1,8 +1,8 @@
 [
   {
     "label": "Geospatial foundation models",
-    "title": "What can a satellite tell us about freight demand?",
-    "text": "Test whether satellite embeddings improve estimates beyond road maps and land-use records, especially in districts with few traffic sensors.",
+    "title": "How do we recognise similar places across regions?",
+    "text": "Compare satellite embeddings with land-use maps when identifying logistics sites. Test on a region excluded from training.",
     "topic": "B3",
     "id": "geo"
   },
@@ -14,23 +14,23 @@
     "id": "human"
   },
   {
-    "label": "Hybrid prediction",
-    "title": "When does simulating agents improve a forecast?",
-    "text": "Combine statistical forecasts with simulated decisions. Test whether modelling interactions improves predictions during disruptions, when past traffic patterns may be less informative.",
+    "label": "Hybrid modelling",
+    "title": "Which parts of a model can move to a new application?",
+    "text": "Combine learned spatial representations with reusable agent behaviours. Measure how much code, local data and expert time a new application requires.",
     "topic": "M3",
     "id": "hybrid"
   },
   {
     "label": "Adaptive digital twins",
-    "title": "When should the twin change its predictions?",
-    "text": "Update the simulation as sensor readings arrive. Track uncertainty to identify when new evidence changes the preferred intervention and when it is too weak to justify a change.",
+    "title": "Which decisions remain robust under local uncertainty?",
+    "text": "Vary local assumptions about service capacity and demand. Identify which plans remain effective across plausible conditions.",
     "topic": "M5",
     "id": "twins"
   },
   {
     "label": "Agentic AI",
-    "title": "Can an AI agent run a reproducible experiment?",
-    "text": "Give an AI agent the task of planning and calibrating simulation runs. Compare its results with conventional optimisation under the same budget. Ask an independent researcher to reproduce its choices from the experiment log.",
+    "title": "How can AI agents help configure a regional model?",
+    "text": "Test whether an AI agent can map local data to model inputs, flag gaps and propose reproducible configurations for expert review.",
     "topic": "M4",
     "id": "agents"
   }
