@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
+
 <title>Research · MARS · HAW Hamburg</title>
 <link rel="icon" href="/portal-assets/mars-logo.png">
 <link rel="stylesheet" href="/portal-assets/site.css">
@@ -21,43 +22,44 @@
     <div class="crumb"><a href="/">Home</a> / Research</div>
     <div class="research-body"><div class="tag">Research agenda</div>
 <h1>Towards <em>Predictive Digital Twins</em> of Human-Environment Systems</h1>
-<p class="intro">What happens when people act on a forecast? Our goal is to connect observations of the physical world with models of individual decisions, then test the resulting predictions against real events.</p>
+<div class="mission-question"><h2>Our central research question</h2><p>How can agentic AI and geospatial foundation models enable the systematic transfer of agent-based simulation models across geographical regions and application domains?</p></div>
+<p class="intro">We want researchers to reuse agent-based models across regions and applications with less manual effort. We study how geospatial foundation models can describe local conditions and how AI agents can help researchers adapt and validate simulations.</p>
 <section class="foundation">
   <div class="tag">What we build on</div>
   <h2>From individual choices to city traffic</h2>
-  <p>The MARS Framework lets us model individual agents in a shared spatial environment. In SmartOpenHamburg, simulated residents follow daily schedules and travel across several transport networks. This gives us a starting point for studying how the decisions of many travellers change conditions for everyone else.</p>
+  <p>The MARS Framework lets us model individual agents in a shared spatial environment. In <a href="/projects/smartopenhamburg/"><u>SmartOpenHamburg</u></a>, simulated residents follow daily schedules and travel across several transport networks. This gives us a starting point for studying how the decisions of many travellers change conditions for everyone else.</p>
   <a class="link" href="/framework/">Explore the framework and mobility model →</a>
 </section>
 <section class="agenda">
   <div class="tag">What we want to test</div>
   <h2>Five research questions</h2>
   <div class="areas"><div class="topic"><span class="num">01 / Geospatial foundation models</span>
-    <h3>What can a satellite tell us about freight demand?</h3><p>Test whether satellite embeddings improve estimates beyond road maps and land-use records, especially in districts with few traffic sensors.</p>
+    <h3>How do we recognise similar places across regions?</h3><p>Compare satellite embeddings with land-use maps when identifying logistics sites. Test on a region excluded from training.</p>
     <a class="link" href="/thesis-topics/#B3">Related thesis · B3 →</a><span class="link"><a href="/publications/?area=geo">Related publications →</a></span></div>
 <div class="topic"><span class="num">02 / Human behaviour</span>
     <h3>Which decisions explain the patterns we observe?</h3><p>Different individual choices can produce the same traffic counts. Compare alternative behavioural rules against independent observations before using them to predict responses to an intervention.</p>
     <a class="link" href="/thesis-topics/#M2">Related thesis · M2 →</a><span class="link"><a href="/publications/?area=human">Related publications →</a></span></div>
-<div class="topic"><span class="num">03 / Hybrid prediction</span>
-    <h3>When does simulating agents improve a forecast?</h3><p>Combine statistical forecasts with simulated decisions. Test whether modelling interactions improves predictions during disruptions, when past traffic patterns may be less informative.</p>
+<div class="topic"><span class="num">03 / Hybrid modelling</span>
+    <h3>Which parts of a model can move to a new application?</h3><p>Combine learned spatial representations with reusable agent behaviours. Measure how much code, local data and expert time a new application requires.</p>
     <a class="link" href="/thesis-topics/#M3">Related thesis · M3 →</a><span class="link"><a href="/publications/?area=hybrid">Related publications →</a></span></div>
 <div class="topic"><span class="num">04 / Adaptive digital twins</span>
-    <h3>When should the twin change its predictions?</h3><p>Update the simulation as sensor readings arrive. Track uncertainty to identify when new evidence changes the preferred intervention and when it is too weak to justify a change.</p>
+    <h3>Which decisions remain robust under local uncertainty?</h3><p>Vary local assumptions about service capacity and demand. Identify which plans remain effective across plausible conditions.</p>
     <a class="link" href="/thesis-topics/#M5">Related thesis · M5 →</a><span class="link"><a href="/publications/?area=twins">Related publications →</a></span></div>
 <div class="topic"><span class="num">05 / Agentic AI</span>
-    <h3>Can an AI agent run a reproducible experiment?</h3><p>Give an AI agent the task of planning and calibrating simulation runs. Compare its results with conventional optimisation under the same budget. Ask an independent researcher to reproduce its choices from the experiment log.</p>
+    <h3>How can AI agents help configure a regional model?</h3><p>Test whether an AI agent can map local data to model inputs, flag gaps and propose reproducible configurations for expert review.</p>
     <a class="link" href="/thesis-topics/#M4">Related thesis · M4 →</a><span class="link"><a href="/publications/?area=agents">Related publications →</a></span></div></div>
 </section>
 <aside id="hamburg" class="feature">
-  <div class="tag">Proposed pilot · Port of Hamburg</div>
-  <h2>One closure, three responses</h2>
-  <p>A road near the port closes. What happens to delivery windows if dispatchers follow a common detour, let drivers choose routes independently or stagger departures?</p>
-  <h3>Reconstruct a disruption</h3>
-  <p>We would combine road maps, time-stamped closures and traffic counts. Annual AlphaEarth Foundations embeddings could describe the surrounding land use. Operational records would establish when the road closed and how long deliveries took.</p>
-  <h3>Measure what each model adds</h3>
-  <p>Compare a statistical forecast with two MARS simulations, one with satellite features and one without. Reserve entire corridors and later events for testing. Measure arrival-time error, missed delivery windows and the reliability of prediction intervals.</p>
-  <h3>Test transfer to a second port</h3>
-  <p>How much local data would it take to reproduce the result elsewhere? A comparison with a Canadian port could reveal which behavioural assumptions travel well and which need local calibration.</p>
-  <a class="link" href="/contact/">Discuss a research collaboration →</a>
+  <div class="tag">Proposed experiment · Model transfer</div>
+  <h2>Change the region, then change the task</h2>
+  <p>Suppose a regional partner wants to compare delivery strategies for essential supplies. Which parts of Hamburg’s mobility model could their team reuse?</p>
+  <h3>First, change the region</h3>
+  <p>Keep the mobility task fixed. Replace Hamburg’s network and activity locations with local data. Compare a map-only setup with one that also uses satellite embeddings. Check simulated activity patterns against observations withheld from calibration.</p>
+  <h3>Then, change the application</h3>
+  <p>In the same region, adapt the scheduling component for deliveries. Introduce depots, vehicle capacities and delivery windows. Compare an expert configuration with one prepared by an AI agent and reviewed by the same team.</p>
+  <h3>Measure the cost of reuse</h3>
+  <p>Record expert hours, local data requirements and changes to code. Compare the results with an independently built local model using the same validation criteria. Document where reuse fails and why.</p>
+  <a class="link" href="/projects/smartopenhamburg/#applications">Explore potential applications →</a>
 </aside>
 </div></div></main>
 <footer class="wrap"><div class="row"><strong>MARS · HAW Hamburg</strong>
@@ -65,6 +67,7 @@
 <a href="https://github.com/MARS-Group-HAW/">GitHub</a>
 <a href="https://www.mars-group.org/imprint/">Imprint</a></div></footer>
 <script src="/portal-assets/menu.js"></script>
+
 
 
 

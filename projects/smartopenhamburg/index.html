@@ -1,30 +1,216 @@
 <!doctype html>
-<html lang="en" dir="ltr" class="mdx-wrapper mdx-page plugin-pages plugin-id-default" data-has-hydrated="false">
-<head>
-<meta charset="UTF-8">
-<meta name="generator" content="Docusaurus v3.10.2">
-<title data-rh="true">SOHH: SmartOpenHamburg | MARS</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://www.mars-group.org/projects/smartopenhamburg"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="SOHH: SmartOpenHamburg | MARS"><meta data-rh="true" name="description" content="SOH Mood bild"><meta data-rh="true" property="og:description" content="SOH Mood bild"><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://www.mars-group.org/projects/smartopenhamburg"><link data-rh="true" rel="alternate" href="https://www.mars-group.org/projects/smartopenhamburg" hreflang="en"><link data-rh="true" rel="alternate" href="https://www.mars-group.org/projects/smartopenhamburg" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://TCUX0F1UOS-dsn.algolia.net" crossorigin="anonymous"><link rel="alternate" type="application/rss+xml" href="/blog/rss.xml" title="MARS RSS Feed">
-<link rel="alternate" type="application/atom+xml" href="/blog/atom.xml" title="MARS Atom Feed">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="Explore how AI agents and geospatial foundation models could help transfer Hamburg’s simulation components to new regions and applications.">
+<title>SmartOpenHamburg · MARS · HAW Hamburg</title>
+<link rel="icon" href="/portal-assets/mars-logo.png">
+<link rel="stylesheet" href="/portal-assets/site.css">
+<link rel="stylesheet" href="/portal-assets/students.css">
+</head><body>
+<header class="wrap"><a class="brand" href="/" aria-label="MARS home">
+<img class="full" src="/portal-assets/mars-full.webp" alt="MARS · Multi-Agent Research &amp; Simulation">
+<span class="compact"><img src="/portal-assets/mars-logo.png" alt="" width="44" height="44">MARS</span></a>
+<button id="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav id="navigation"><a href="/research/">Research</a>
+<a href="/publications/">Publications</a>
+<a href="/framework/">Framework</a>
+<details class="students-menu"><summary>Students</summary><div><a href="/thesis-topics/">Thesis topics</a><a href="/student-work/">Student work</a></div></details>
+<a href="/people/">Team</a>
+<a href="/contact/" class="btn">Contact</a></nav></header>
+<main class="inner smartopenhamburg"><div class="page wrap">
+    <div class="crumb"><a href="/">Home</a> / SmartOpenHamburg</div>
+    <div class="smartopenhamburg-body"><div class="tag">Flagship project · Hamburg as a reference model</div>
+<h1>SmartOpen<wbr><em>Hamburg</em></h1>
+<div class="soh-grid">
+  <div>
+    <h2>From Hamburg to other cities and regions</h2>
+    <p>How much of a simulation can we reuse when the place or the task changes? We aim to turn components of Hamburg’s mobility model into reusable base models. AI agents would help adapt them to local conditions using geospatial foundation models.</p>
+    <div class="actions"><a class="btn primary" href="#applications">Explore applications ↓</a><a class="btn" href="#papers">Publications ↓</a></div>
+  </div>
+  <div class="soh-stack">
+    <div class="num">Proposed transfer process</div>
+    <ol>
+      <li><b>Reuse</b>Agent behaviours, schedules and network logic</li>
+      <li><b>Localise</b>Regional maps, satellite features and local rules</li>
+      <li><b>Adapt</b>AI-assisted configuration and expert review</li>
+      <li><b>Validate</b>Independent observations from the new region</li>
+    </ol>
+  </div>
+</div>
+<section id="agenda">
+  <div class="tag">Research agenda</div>
+  <h2>What can we carry over from Hamburg?</h2>
+  <div class="grid">
+    <article><div class="num">01 / Reusable base models</div><h3>Separate rules from places</h3><p>A traveller and a delivery driver both visit places in sequence. Can they share scheduling and movement logic while each follows different constraints? We want to isolate reusable components and document their assumptions.</p><a class="link" href="/thesis-topics/#M3">Master’s topic M3 →</a></article>
+    <article><div class="num">02 / Geospatial foundation models</div><h3>Describe a new region</h3><p>We plan to test whether representations from models such as AlphaEarth Foundations help identify comparable land uses across regions. Local maps and observations would help check those matches.</p><a class="link" href="/thesis-topics/#B1">Bachelor’s topic B1 →</a></article>
+    <article><div class="num">03 / Agentic AI</div><h3>Support the modeller</h3><p>An AI agent could map local data fields, flag missing inputs and propose a configuration. Researchers would review assumptions, approve changes and compare runs with an independently configured model.</p><a class="link" href="/thesis-topics/#M4">Master’s topic M4 →</a></article>
+  </div>
+</section>
+<section class="soh-grid" id="applications">
+  <div><div class="tag">Potential applications</div>
+    <h2>One base model, different decisions</h2>
+    <p>These are candidate studies. Each asks which parts of the model can be reused and what domain experts would need to supply.</p>
+    <a class="link" href="/research/#hamburg">How we would measure transfer →</a>
+  </div>
+  <div class="soh-domains">
+    <details open><summary>Logistics</summary><p>Can a new distribution centre serve rural communities within delivery windows? Reuse the transport network and scheduling logic, then add depot locations, fleet capacities and order data.</p></details>
+    <details><summary>Disaster management</summary><p>How could a region allocate temporary shelters during flooding? Combine household activity models with local flood scenarios, accessibility needs and shelter capacities.</p></details>
+    <details><summary>Critical infrastructure (KRITIS)</summary><p>How could essential care continue during a prolonged power outage? Model service areas and dependencies, then compare continuity plans with regional operators.</p></details>
+    <details><summary>National security</summary><p>How could neighbouring regions coordinate civilian supplies during a prolonged emergency? Test mutual aid arrangements using synthetic demand and aggregate capacities.</p></details>
+  </div>
+</section>
+<section class="soh-grid">
+  <div><div class="tag">The existing model</div><h2>One city, many schedules</h2></div>
+  <div><p>Developed with the City of Hamburg, SmartOpenHamburg uses the MARS Framework to simulate daily travel. Individual agents move between activities on connected walking, cycling, road and public transport networks. A change to one leg can affect the rest of the day.</p>
+  <a class="link" href="/framework/">How the MARS Framework works →</a></div>
+</section>
+<details class="soh-example"><summary>Inside the Hamburg model · A journey via Kellinghusenstraße</summary>
+<div class="soh-grid">  <figure>
+    <svg viewBox="0 0 510 308" role="img" aria-label="Two illustrative paths from home converge at Kellinghusenstraße and share the same train to work.">
+      <defs><pattern id="blocks" width="56" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-21)"><rect width="50" height="38" rx="4" fill="#17375e"/></pattern></defs>
+      <rect width="510" height="308" fill="url(#blocks)"/>
+      <path d="M398 -30Q284 26 345 106T290 215T280 340" fill="none" stroke="#286093" stroke-width="24"/>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7">
+        <path d="M46 164L134 76H221L280 135" stroke="#ffc365" stroke-dasharray="2 13"/>
+        <path d="M46 164L105 223H192L280 135" stroke="#54e2cf"/>
+        <path d="M280 135H378L462 219" stroke="#98bcff"/>
+      </g>
+      <g fill="#fff" stroke="#0c2142" stroke-width="4"><circle cx="46" cy="164" r="10"/><circle cx="280" cy="135" r="13"/><circle cx="462" cy="219" r="10"/></g>
+      <g fill="white" font-size="16" font-family="Arial,sans-serif" font-weight="bold">
+        <text x="20" y="139">Home</text><text x="136" y="56" fill="#ffc365">Walk</text>
+        <text x="103" y="253" fill="#54e2cf">Bike</text><text x="266" y="105">Kellinghusenstraße</text>
+        <text x="311" y="164" fill="#98bcff">U-Bahn</text><text x="437" y="250">Work</text>
+      </g>
+    </svg>
+    <figcaption>Journey schematic · Hamburg, Germany · Not to scale</figcaption>
+  </figure><p>This teaching example illustrates how the timing of one activity constrains the next. The same scheduling principle could apply to a shipment meeting a departure window.</p></div>
+<section class="soh-grid" id="transfer">
+  <div><div class="tag">Interactive example · Kellinghusenstraße</div>
+    <h2>Which train can you catch?</h2>
+    <p>Leave home at 08:00. Walking takes 12 minutes. Cycling takes 7 minutes, including parking. Both routes need another 2 minutes to reach the platform. Trains leave from 08:00 at the selected interval. The ride takes 10 minutes.</p>
+    <p class="small">Illustration only · Invented times, no simulation data. The example uses a simplified timetable and assumes immediate boarding.</p>
+  </div>
+  <div class="soh-tool" hidden>
+    <label for="interval">Minutes between trains</label>
+    <select id="interval"><option>5</option><option selected>10</option><option>15</option></select>
+    <table><thead><tr><th>Trip</th><th>Walk</th><th>Bike</th></tr></thead>
+    <tbody id="times"></tbody></table>
+    <p id="outcome" aria-live="polite"></p>
+  </div>
+  <noscript>With trains every ten minutes, the cyclist catches the 08:10 train and the walker catches the 08:20. With a fifteen-minute interval, both catch the 08:15.</noscript>
+</section>
+</details>
+<section id="contributions">
+  <div class="tag">Scientific contributions</div>
+  <h2>From city traffic to reusable models</h2>
+  <ol class="soh-line">
+    <li><a href="#study-traffic"><b>2019</b>Traffic at city scale</a></li>
+    <li><a href="#study-smarter-cities"><b>2021</b>Urban digital twins</a></li>
+    <li><a href="#study-kellinghusen"><b>2021</b>Multimodal journeys</a></li>
+    <li><a href="#study-nahverkehr"><b>2022</b>Public health</a></li>
+    <li><a href="#agenda"><b>Proposed</b>Model transfer</a></li>
+  </ol>
+</section>
+<section id="papers">
+  <div class="tag">Research publications</div>
+  <h2>SmartOpenHamburg publications</h2>
+  <div class="soh-papers"><article class="soh-paper" id="study-smarter-cities">
+        <div class="num">2021 · ACM SIGSIM-PADS</div>
+        <h3><a href="/publications/#paper-smarter-cities">Multi-Agent Systems and Digital Twins for Smarter Cities</a></h3>
+        <p class="small">Thomas Clemen, Nima Ahmady-Moghaddam, Ulfia A. Lenfers, Florian Ocker, Daniel Osterholz, Jonathan Ströbele, Daniel Glake</p>
+        <p>How can the choices of individual travellers inform decisions about an entire city? This paper connects multi-agent simulation with urban digital twins.</p>
+        <div class="profiles"><a href="https://doi.org/10.1145/3437959.3459254">DOI</a> <a href="https://reposit.haw-hamburg.de/handle/20.500.12738/12933">Record</a> <a href="/publications/#paper-smarter-cities">Full citation</a></div>
+        <details><summary>BibTeX</summary><pre>@inproceedings{mars-smarter-cities,
+  title = {{Multi-Agent Systems and Digital Twins for Smarter Cities}},
+  author = {Thomas Clemen and Nima Ahmady-Moghaddam and Ulfia A. Lenfers and Florian Ocker and Daniel Osterholz and Jonathan Ströbele and Daniel Glake},
+  year = {2021},
+  booktitle = {ACM SIGSIM-PADS},
+  pages = {45--55},
+  doi = {10.1145/3437959.3459254},
+  url = {https://reposit.haw-hamburg.de/handle/20.500.12738/12933}
+}</pre></details>
+      </article>
+<article class="soh-paper" id="study-kellinghusen">
+        <div class="num">2021 · Land</div>
+        <h3><a href="/publications/#paper-kellinghusen">Incorporating Multi-Modal Travel Planning into an Agent-Based Model: A Case Study at the Train Station Kellinghusenstraße in Hamburg</a></h3>
+        <p class="small">Ulfia Annette Lenfers, Nima Ahmady-Moghaddam, Daniel Glake, Florian Ocker, Jonathan Ströbele, Thomas Clemen</p>
+        <p>The Kellinghusenstraße case study shows how agents plan journeys across several modes of transport. The linked dataset and model code support further experiments.</p>
+        <div class="profiles"><a href="https://doi.org/10.3390/land10111179">DOI</a> <a href="https://doi.org/10.48441/41201.467">Dataset</a> <a href="https://git.haw-hamburg.de/mars/model-deployments/-/tree/master/SOHKellinghusenBox">Code</a> <a href="/publications/#paper-kellinghusen">Full citation</a></div>
+        <details><summary>BibTeX</summary><pre>@article{mars-kellinghusen,
+  title = {{Incorporating Multi-Modal Travel Planning into an Agent-Based Model: A Case Study at the Train Station Kellinghusenstraße in Hamburg}},
+  author = {Ulfia Annette Lenfers and Nima Ahmady-Moghaddam and Daniel Glake and Florian Ocker and Jonathan Ströbele and Thomas Clemen},
+  year = {2021},
+  journal = {Land},
+  volume = {10},
+  number = {11},
+  pages = {1179},
+  doi = {10.3390/land10111179}
+}</pre></details>
+      </article></div>
+  <h2>Related research</h2>
+  <div class="soh-papers"><article class="soh-paper" id="study-nahverkehr">
+        <div class="num">2022 · Nachhaltige StadtGesundheit Hamburg II</div>
+        <h3><a href="/publications/#paper-nahverkehr">Ein digitaler Zwilling des Hamburger Verkehrsgeschehens als Analysetool für epidemiologische Fragestellungen am Beispiel der Verbreitung von Viren über den öffentlichen Nahverkehr</a></h3>
+        <p class="small">Ulfia Annette Lenfers, Nima Ahmady-Moghaddam, Thomas Clemen</p>
+        <p>The authors use Hamburg’s transport model to study how journeys on public transport can contribute to the spread of viruses.</p>
+        <div class="profiles"><a href="https://pub.uni-bielefeld.de/download/2986162/2986209/9783962389512.pdf#page=173">PDF</a> <a href="/publications/#paper-nahverkehr">Full citation</a></div>
+        <details><summary>BibTeX</summary><pre>@incollection{mars-nahverkehr,
+  title = {{Ein digitaler Zwilling des Hamburger Verkehrsgeschehens als Analysetool für epidemiologische Fragestellungen am Beispiel der Verbreitung von Viren über den öffentlichen Nahverkehr}},
+  author = {Ulfia Annette Lenfers and Nima Ahmady-Moghaddam and Thomas Clemen},
+  year = {2022},
+  booktitle = {Nachhaltige StadtGesundheit Hamburg II},
+  publisher = {oekom},
+  isbn = {978-3-96238-390-9},
+  url = {https://pub.uni-bielefeld.de/download/2986162/2986209/9783962389512.pdf\#page=173}
+}</pre></details>
+      </article>
+<article class="soh-paper" id="study-traffic">
+        <div class="num">2019 · Summer Simulation Conference</div>
+        <h3><a href="/publications/#paper-traffic">Large-scale traffic simulation for smart city planning with MARS</a></h3>
+        <p class="small">Julius Weyl, Ulfia A. Lenfers, Thomas Clemen, Daniel Glake, Fabian Panse, Norbert Ritter</p>
+        <p>This earlier study explores how MARS can simulate traffic at the scale needed for urban planning.</p>
+        <div class="profiles"><a href="https://doi.org/10.5555/3374138.3374140">DOI</a> <a href="https://reposit.haw-hamburg.de/handle/20.500.12738/4484">Record</a> <a href="/publications/#paper-traffic">Full citation</a></div>
+        <details><summary>BibTeX</summary><pre>@inproceedings{mars-traffic,
+  title = {{Large-scale traffic simulation for smart city planning with MARS}},
+  author = {Julius Weyl and Ulfia A. Lenfers and Thomas Clemen and Daniel Glake and Fabian Panse and Norbert Ritter},
+  year = {2019},
+  booktitle = {Summer Simulation Conference},
+  doi = {10.5555/3374138.3374140},
+  url = {https://reposit.haw-hamburg.de/handle/20.500.12738/4484}
+}</pre></details>
+      </article></div>
+  <a class="link" href="/publications/">Search all MARS publications →</a>
+</section>
+<section id="student-research">
+  <div class="tag">Student research</div>
+  <h2>Related theses and posters</h2>
+  <p>These student projects explore mobility at different scales, from traffic lights in Hamburg to freight routes across Germany.</p>
+  <div class="soh-works"><a class="work" data-kind="poster" href="https://www.mars-group.org/img/student-work/posters/fischer_fw2_poster.pdf" target="_blank" rel="noopener"><img loading="lazy" alt="" src="https://www.mars-group.org/img/student-work/posters/fischer_fw2_poster.png"><span><small>Master poster · Summer 2025</small><strong>Agentenbasierte Nachbildung des LKW-Verkehrs im deutschen Straßennetz</strong>Dennis Fischer</span><b>PDF →</b></a>
+<a class="work" data-kind="ba" href="https://www.mars-group.org/img/student-work/theses/doege_ba_thesis.pdf" target="_blank" rel="noopener"><span><small>Bachelor’s thesis · Summer 2022</small><strong>Bestimmung einer Gruenen Welle bei Lichtsignalschaltungen für Alster-Fahrradfahrer durch agentenbasierte Simulation mithilfe des MARS-Frameworks</strong>Kalvin Doege</span><b>PDF →</b></a>
+<a class="work" data-kind="ba" href="https://www.mars-group.org/img/student-work/theses/osterholz_ba_thesis.pdf" target="_blank" rel="noopener"><span><small>Bachelor’s thesis · Winter 2021</small><strong>Implementierung einer ereignisbasierten Routenanpassung in MARS mithilfe von simulierten IoT-Sensordaten</strong>Daniel Osterholz</span><b>PDF →</b></a></div>
+  <a class="link" href="/student-work/">Browse the full student archive →</a>
+</section>
+<section class="soh-grid">
+  <div><div class="tag">Open science &amp; collaboration</div>
+    <h2>Bring a region and a research question</h2>
+    <p>Which decisions should a model support in your region? We welcome partners who can provide local expertise, a comparison case and observations for independent validation.</p>
+  </div>
+  <div class="resources">
+    <a href="https://github.com/MARS-Group-HAW/model-soh">Model source code</a>
+    <a href="https://www.mars-group.org/docs/tutorial/soh/scenarios/">Simulation scenarios</a>
+    <a href="/thesis-topics/">Available thesis topics</a>
+    <a href="mailto:Ulfia.Clemen@haw-hamburg.de">Project contact · Dr. Ulfia Clemen</a>
+  </div>
+</section>
+</div></div></main>
+<footer class="wrap"><div class="row"><strong>MARS · HAW Hamburg</strong>
+
+<a href="https://github.com/MARS-Group-HAW/">GitHub</a>
+<a href="https://www.mars-group.org/imprint/">Imprint</a></div></footer>
+<script src="/portal-assets/menu.js"></script>
 
 
 
-
-<link rel="search" type="application/opensearchdescription+xml" title="MARS" href="/opensearch.xml">
-
-<link rel="stylesheet" href="/katex/katex.min.css"><link rel="stylesheet" href="/assets/css/styles.f8d83564.css">
-<script src="/assets/js/runtime~main.e1f57ba2.js" defer="defer"></script>
-<script src="/assets/js/main.434d2bbc.js" defer="defer"></script>
-</head>
-<body>
-<svg style="display: none;"><defs>
-<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
-</defs></svg>
-<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a href="/index.html" target="_blank" rel="noopener noreferrer" class="navbar__brand"><div class="navbar__logo"><img src="/img/MARS GROUP Icon.png" alt="MARS GROUP Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/MARS GROUP Icon.png" alt="MARS GROUP Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">MARS</b></a><a href="/research/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Research<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="/publications/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Publications<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="/framework/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Framework<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="/thesis-topics/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Thesis topics<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="/student-work/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Student work<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="/people/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Team<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="/contact/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Contact<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" class="DocSearch DocSearch-Button" aria-label="Search (Meta+k)" aria-keyshortcuts="Meta+k"><span class="DocSearch-Button-Container"><svg width="20" height="20" class="DocSearch-Search-Icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" stroke="currentColor" fill="none" stroke-width="1.4"></circle><path d="m21 21-4.3-4.3" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="DocSearch-Button-Placeholder">Search</span></span><span class="DocSearch-Button-Keys"></span></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="container container--fluid margin-vert--lg"><div class="row mdxPageWrapper_j9I6"><div class="col col--8"><article><header><h1>SOHH: SmartOpenHamburg</h1></header>
-<p><img decoding="async" loading="lazy" alt="SOH Mood bild" src="/assets/images/csm_SmartOpen_City_56ba29513f-e66ab5429bf99fc6e657a8dc22e26d81.jpeg" width="1920" height="1080" class="img_ev3q"></p>
-<p>Contact: <a href="mailto:Ulfia.Clemen@haw-hamburg.de" target="_blank" rel="noopener noreferrer" class="">Dr. Ulfia Clemen</a></p>
-<p>The SmartOpenHamburg (SOHH) project is an initiative developed in collaboration with the City of Hamburg to analyze and optimize Hamburg’s transportation system. Here, the transformation of mobility plays a central role: a transport infrastructure in which participants can switch as seamlessly as possible between different public and private transport modalities during their journey should both relieve traffic density within the transport network and promote the sustainability and environmental friendliness of transport.</p>
-<p>MARS Group contributes to this project a traffic model of the city of Hamburg in the form of a multi-agent system. The model has a georeferenced digital map of Hamburg’s traffic networks from multiple modalities (including pedestrian, bicycle, car), georeferenced structures and features of the city (buildings, rental bike stations, and various other points of interest within the city), complex pathfinding and movement algorithms to simulate typical traffic events and scenarios, multiple modalities each with its own configuration, and much more.</p>
-<p>The SOHH model is in continuous development and strives to be able to simulate a variety of scenarios relevant to traffic and urban planning.</p>
-<p>Current SOHH deployments for testing can be found <a class="" href="/docs/tutorial/soh/scenarios">here</a>.</p></article></div></div></main></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__links text--center"><div class="footer__links"><a class="footer__link-item" href="/docs/tutorial/intro">Tutorial</a><span class="footer__link-separator">·</span><a href="/docfx/index.html" target="_blank" rel="noopener noreferrer" class="footer__link-item">API<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><span class="footer__link-separator">·</span><a href="https://github.com/MARS-Group-HAW/" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><span class="footer__link-separator">·</span><a class="footer__link-item" href="/imprint">Imprint</a></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 MARS Group.</div></div></div></footer></div>
-</body>
-</html>
+<script src="/portal-assets/transfer.js"></script>
+</body></html>
