@@ -88,3 +88,10 @@ Die Suche berücksichtigt nur Einträge mit discover gleich true. Voreingestellt
 3. Im Prüfbranch node portal/test.cjs ausführen, anschließend den geprüften Pull Request nach main übernehmen. Nur freigegebene Einträge erscheinen nach dem Build. Der Website-Build funktioniert auch bei Ausfällen der bibliografischen Dienste.
 
 Lokale Tests ohne API-Zugriff mit python3 -B portal/test_discovery.py und node portal/test.cjs. Ein manueller Einzelimport mit python3 portal/discover.py DOI aktualisiert die lokale Prüfliste.
+
+### SmartOpenHamburg
+
+Edit the project at `portal/content/smartopenhamburg.html`. The portal build replaces the legacy Docusaurus output at `/projects/smartopenhamburg/`. Use the integrated build for previews.
+
+In a publication record, add `"projects": {"smartopenhamburg": {"group":"project","contribution":"One sentence in English."}}` for documented project outputs. Use `"related"` as the group for background or subsequent applications. Keep the existing singular `project` URL if present. The timeline links to study IDs, so update those links when removing a featured study.
+For student work, add the archived PDF filename to `portal/content/project-work.json`. Titles, semesters and authors come from the original student archive. Run `yarn test:portal` before publishing.

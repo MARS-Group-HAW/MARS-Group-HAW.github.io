@@ -277,6 +277,7 @@
   },
   {
     "id": "nahverkehr",
+    "projects": {"smartopenhamburg": {"group": "related", "contribution": "The authors use Hamburg’s transport model to study how journeys on public transport can contribute to the spread of viruses."}},
     "year": 2022,
     "type": "Book chapter",
     "title": "Ein digitaler Zwilling des Hamburger Verkehrsgeschehens als Analysetool für epidemiologische Fragestellungen am Beispiel der Verbreitung von Viren über den öffentlichen Nahverkehr",
@@ -297,6 +298,7 @@
   },
   {
     "id": "smarter-cities",
+    "projects": {"smartopenhamburg": {"group": "project", "contribution": "How can the choices of individual travellers inform decisions about an entire city? This paper connects multi-agent simulation with urban digital twins."}},
     "year": 2021,
     "type": "Conference paper",
     "title": "Multi-Agent Systems and Digital Twins for Smarter Cities",
@@ -347,6 +349,7 @@
   },
   {
     "id": "kellinghusen",
+    "projects": {"smartopenhamburg": {"group": "project", "contribution": "The Kellinghusenstraße case study shows how agents plan journeys across several modes of transport. The linked dataset and model code support further experiments."}},
     "year": 2021,
     "type": "Journal article",
     "title": "Incorporating Multi-Modal Travel Planning into an Agent-Based Model: A Case Study at the Train Station Kellinghusenstraße in Hamburg",
@@ -438,6 +441,7 @@
   },
   {
     "id": "traffic",
+    "projects": {"smartopenhamburg": {"group": "related", "contribution": "This earlier study explores how MARS can simulate traffic at the scale needed for urban planning."}},
     "year": 2019,
     "type": "Conference paper",
     "title": "Large-scale traffic simulation for smart city planning with MARS",

@@ -214,3 +214,59 @@ section.paths{padding:48px 0 64px}
 .students-menu a:hover{background:#edf4fc}
 .students-menu:has([aria-current]) summary{color:#174ecb}
 @media(max-width:980px){.students-menu div{position:static;box-shadow:none}.students-menu{text-align:center}.students-menu summary{padding:0 0 6px}}
+
+/* SmartOpenHamburg */
+.soh-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px 6%;align-items:center}
+.smartopenhamburg section{margin-top:60px;padding-top:48px;border-top:1px solid var(--line)}
+.smartopenhamburg h2{font-size:clamp(30px,3vw,46px);max-width:27ch}
+.smartopenhamburg figure{margin:0;border-radius:12px;overflow:hidden;background:#0c2142;color:#deebff}
+.smartopenhamburg svg{display:block;width:100%}
+.smartopenhamburg figcaption{font-size:13px;padding:12px 18px}
+.smartopenhamburg .small{margin-top:18px}
+.soh-tool{padding:clamp(16px,3vw,40px);background:#eff5ff;border-radius:12px}
+.soh-tool select{font:inherit;margin-left:10px;padding:4px 8px;border:1px solid #879fc0;border-radius:5px;background:white;color:#0c2142}
+.soh-tool table{width:100%;margin:18px 0;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+.soh-tool th:first-child{text-align:left}
+.soh-tool td,.soh-tool th{padding:10px 0;border-bottom:1px solid var(--line)}
+.soh-tool p{color:#1745a9;font-weight:bold}
+@media(max-width:850px){.soh-grid,.smartopenhamburg .grid{grid-template-columns:1fr;gap:22px}.smartopenhamburg section{margin-top:40px;padding-top:28px}.soh-tool{font-size:15px}}
+.soh-line{display:grid;grid-template-columns:repeat(5,1fr);padding:0;list-style:none}
+.soh-line li{border-top:2px solid #b5c9e8;position:relative;padding:20px 10px 0 0}
+.soh-line li:before{content:'';position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.soh-line li:last-child:before{background:#c98415}
+.soh-line b{display:block;color:var(--blue);font-size:21px}
+.soh-papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6%}
+.soh-paper{overflow-wrap:anywhere;min-width:0}
+.soh-paper h3{margin:12px 0;font-size:clamp(21px,2vw,27px)}
+.soh-paper .small{margin:0 0 14px;max-width:none}
+.soh-paper details,.soh-works{margin-top:20px}
+.soh-paper summary{font-size:16px;padding:12px 0}
+.soh-paper pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff5ff;padding:14px;font-size:13px}
+@media(max-width:800px){
+ .soh-papers,.soh-line{display:block}
+ .soh-line li{border-top:0;border-left:2px solid #b5c9e8;padding:0 0 16px 21px}
+ .soh-line li:before{left:-7px;top:8px}
+ .soh-works .work{flex-wrap:wrap;gap:8px}
+ .soh-works .work img{display:none}
+}
+.soh-stack{padding:clamp(22px,3vw,44px);background:#0c2142;color:#deebff;border-radius:12px}
+.soh-stack .num{color:#8fdddb}
+.soh-stack ol{list-style:none;padding:0;margin:20px 0 0;counter-reset:stage}
+.soh-stack li{counter-increment:stage;position:relative;padding:13px 0 13px 42px;border-top:1px solid #375474;font-size:15px}
+.soh-stack li:before{content:counter(stage,decimal-leading-zero);position:absolute;left:0;top:17px;color:#ffc365;font:600 16px monospace}
+.soh-stack b{display:block;color:white;font-size:19px}
+.soh-example{margin-top:30px}
+.soh-example summary,.soh-domains summary{padding-right:28px;position:relative}
+.soh-example summary:after,.soh-domains summary:after{position:absolute;right:2px;top:17px}
+.soh-example[open]{border-bottom:1px solid var(--line);padding-bottom:30px}
+
+/* The mission question stays in the opening text above the globe on phones. */
+.mission-question{border-left:3px solid #c78418;padding-left:clamp(14px,1.35vw,22px);max-width:65ch}
+.mission-question h2{color:#174ecb;text-transform:uppercase;font:700 12px/1.5 'Courier New',monospace;letter-spacing:.1em;margin:0 0 7px}
+.mission-question p{color:#102d53;font:500 clamp(18px,1.45vw,23px)/1.42 Arial,sans-serif;letter-spacing:-.014em;width:100%;max-width:56ch;text-wrap:pretty;overflow-wrap:anywhere}
+.research .mission-question{margin-bottom:26px}
+.home .copy{padding-block:52px 72px}
+.home .copy .actions{margin-top:26px}
+@media(min-width:741px) and (max-width:980px){.home .mission-question{width:88%}.home .copy .btn{font-size:14px;padding:11px 12px}}
+@media(max-width:740px){.home .copy{padding:32px 0 0}.home .copy h1{margin:18px 0 22px}.mission-question h2{font-size:11px}.mission-question p{font-size:17px}.home .copy .actions{margin-top:20px}.home .copy .btn{font-size:13px}}
+@media(max-width:410px){.home .copy .actions{display:grid;grid-template-columns:1fr}.home .copy .btn{justify-content:space-between;padding-inline:16px}}

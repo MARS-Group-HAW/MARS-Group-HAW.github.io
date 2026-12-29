@@ -13,6 +13,7 @@
   "mission": {
     "name": "MARS – Multi-Agent Research and Simulation",
     "headline": "Towards Predictive Digital Twins of Human-Environment Systems",
-    "statement": "Integrating geospatial foundation models, autonomous agents and large-scale simulation to understand, predict and improve complex real-world systems."
+    "statement": "Integrating geospatial foundation models, autonomous agents and large-scale simulation to understand, predict and improve complex real-world systems.",
+    "question": "How can agentic AI and geospatial foundation models enable the systematic transfer of agent-based simulation models across geographical regions and application domains?"
   }
 }

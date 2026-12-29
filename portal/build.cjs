@@ -8,7 +8,7 @@ const data = name => JSON.parse(read('content/' + name + '.json'));
 const {email, pages, mission} = data('site');
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<','&lt;')
   .replaceAll('>','&gt;').replaceAll('"','&quot;');
-const href = slug => slug === 'home' ? '/' : '/' + slug + '/';
+const href = slug => slug === 'smartopenhamburg' ? '/projects/smartopenhamburg/' : slug === 'home' ? '/' : '/' + slug + '/';
 
 function archiveItems(file) {
   // Read the same StudentWork entries used by the existing Docusaurus pages.
@@ -33,6 +33,7 @@ function archiveItems(file) {
     const img = kind === 'poster' ? '<img loading="lazy" alt="" src="' + asset('pathImage') + '">' : '';
     const period = (term.startsWith('ss') ? 'Summer ' : 'Winter ') + term.slice(2);
     return {
+      pdf: get('pathPdf').split('/').pop(),
       date: term.slice(2) + term.slice(0,2),
       html: '<a class="work" data-kind="' + kind + '" href="' + asset('pathPdf') + '" target="_blank" rel="noopener">' +
         img + '<span><small>' + labels[kind] + ' · ' + period + '</small><strong>' +
@@ -82,10 +83,21 @@ function directory() {
   }).join('\n');
 }
 
+function selectedWork(project) {
+  const files = data('project-work')[project];
+  const selected = works.filter(w=>files.includes(w.pdf));
+  assert(files.length === new Set(files).size && files.every(f=>selected.filter(w=>w.pdf===f).length===1),
+    'Check student PDF filenames for ' + project);
+  return selected.map(w=>w.html).join('\n');
+}
 const fields = {
+  sohPapers: pubs.projectPapers('smartopenhamburg','project'),
+  sohRelated: pubs.projectPapers('smartopenhamburg','related'),
+  sohStudents: selectedWork('smartopenhamburg'),
   groupName: escape(mission.name),
   headline: escape(mission.headline).replace('Predictive Digital Twins', '<em>Predictive Digital Twins</em>'),
   statement: escape(mission.statement),
+  question: escape(mission.question),
   people: directory(),
   leadLinks: pubs.profile('Thomas Clemen'),
   library: pubs.library,
@@ -123,6 +135,7 @@ function render(slug, label) {
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${home ? '<meta name="description" content="' + fields.statement + '">' : ''}
+${slug === 'smartopenhamburg' ? '<meta name="description" content="Explore how AI agents and geospatial foundation models could help transfer Hamburg’s simulation components to new regions and applications.">' : ''}
 <title>${title} · HAW Hamburg</title>
 <link rel="icon" href="/portal-assets/mars-logo.png">
 <link rel="stylesheet" href="/portal-assets/site.css">
@@ -142,14 +155,17 @@ ${home?'<span class="small">Illustrative network · Map data from <a href="https
 ${home ? '<script src="/portal-assets/earth.js"></script>' : ''}
 ${['thesis-topics','student-work'].includes(slug)?'<script src="/portal-assets/students.js"></script>':''}
 ${slug === 'publications' ? '<script src="/portal-assets/publications.js"></script>' : ''}
+${slug === 'smartopenhamburg' ? '<script src="/portal-assets/transfer.js"></script>' : ''}
 </body></html>`;
 }
 
 fs.cpSync(path.join(__dirname,'assets'),path.join(out,'portal-assets'),{recursive:true});
-for (const [slug,label] of Object.entries(pages)) {
+// Keep the published project URL. As with home, replace the Docusaurus output after build.
+const routes = {...pages, smartopenhamburg: 'SmartOpenHamburg'};
+for (const [slug,label] of Object.entries(routes)) {
   assert(/^[a-z-]+$/.test(slug));
   const folder = path.join(out,href(slug));
   fs.mkdirSync(folder,{recursive:true});
   fs.writeFileSync(path.join(folder,'index.html'),render(slug,label));
 }
-console.log('MARS pages:',Object.keys(pages).length,'Topics:',ids.size,'Student work:',works.length);
+console.log('MARS pages:',Object.keys(routes).length,'Topics:',ids.size,'Student work:',works.length);
