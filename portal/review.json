@@ -1,1 +1,458 @@
-[]
+[
+  {
+    "id": "doi-51428e7f9f15d4",
+    "year": 2021,
+    "type": "Book chapter",
+    "title": "Towards Taming the Adaptivity Problem",
+    "authors": [
+      "Daniel Glake",
+      "Felix Kiehn",
+      "Mareike Schmidt",
+      "Norbert Ritter"
+    ],
+    "venue": "Communications in Computer and Information Science",
+    "doi": "10.1007/978-3-030-87568-8_5",
+    "areas": [],
+    "pages": "83-99",
+    "sources": [
+      "orcid · Daniel Glake",
+      "dblp · Daniel Glake"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-85137f88949f02",
+    "year": 2019,
+    "type": "Journal article",
+    "title": "Linking scales and disciplines: an interdisciplinary cross-scale approach to supporting climate-relevant ecosystem management",
+    "authors": [
+      "Christian Berger",
+      "Mari Bieri",
+      "Karen Bradshaw",
+      "Christian Brümmer",
+      "Thomas Clemen",
+      "Thomas Hickler",
+      "Werner Leo Kutsch",
+      "Ulfia A. Lenfers",
+      "Carola Martens",
+      "Guy F. Midgley",
+      "Kanisios Mukwashi",
+      "Victor Odipo",
+      "Simon Scheiter",
+      "Christiane Schmullius",
+      "Jussi Baade",
+      "Justin C. O. du Toit",
+      "Robert J. Scholes",
+      "Izak P. J. Smit",
+      "Nicola Stevens",
+      "Wayne Twine"
+    ],
+    "venue": "Climatic Change",
+    "doi": "10.1007/s10584-019-02544-0",
+    "areas": [],
+    "volume": "156",
+    "number": "1-2",
+    "pages": "139-150",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-6ea2ef4df3e7f9",
+    "year": 1996,
+    "type": "Journal article",
+    "title": "Calculation and simulation of wind controlled canopy interception of a beech forest in Northern Germany",
+    "authors": [
+      "G. Hörmann",
+      "A. Branding",
+      "T. Clemen",
+      "M. Herbst",
+      "A. Hinrichs",
+      "F. Thamm"
+    ],
+    "venue": "Agricultural and Forest Meteorology",
+    "doi": "10.1016/0168-1923(95)02275-9",
+    "areas": [],
+    "volume": "79",
+    "number": "3",
+    "pages": "131-148",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-9770bce2cc0234",
+    "year": 2017,
+    "type": "Journal article",
+    "title": "Exploring survival strategies of African Savanna trees by partial ordering techniques",
+    "authors": [
+      "Ulfia A. Lenfers",
+      "Rainer Bruggemann",
+      "Thomas Clemen"
+    ],
+    "venue": "Ecological Informatics",
+    "doi": "10.1016/j.ecoinf.2017.08.008",
+    "areas": [],
+    "volume": "42",
+    "pages": "14-23",
+    "sources": [
+      "orcid · Thomas Clemen",
+      "dblp · Thomas Clemen",
+      "orcid · Ulfia A. Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-63d2dc772d0622",
+    "year": 1996,
+    "type": "Journal article",
+    "title": "A partial budget of primary organic carbon flows in the littoral zone of a hardwater lake",
+    "authors": [
+      "Mark O. Gessner",
+      "Barbara Schieferstein",
+      "Ute Müller",
+      "Susanne Barkmann",
+      "Ulfia A. Lenfers"
+    ],
+    "venue": "Aquatic Botany",
+    "doi": "10.1016/s0304-3770(96)01064-9",
+    "areas": [],
+    "volume": "55",
+    "number": "2",
+    "pages": "93-105",
+    "sources": [
+      "orcid · Ulfia A. Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-f01ee23151461d",
+    "year": 1998,
+    "type": "Journal article",
+    "title": "The use of scale information for integrating simulation models into environmental information systems",
+    "authors": [
+      "Thomas Clemen"
+    ],
+    "venue": "Ecological Modelling",
+    "doi": "10.1016/s0304-3800(98)00022-2",
+    "areas": [],
+    "volume": "108",
+    "number": "1-3",
+    "pages": "107-113",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-3fcde1ceb87930",
+    "year": 2014,
+    "type": "Journal article",
+    "title": "Changing the resilience paradigm",
+    "authors": [
+      "Igor Linkov",
+      "Todd Bridges",
+      "Felix Creutzig",
+      "Jennifer Decker",
+      "Cate Fox-Lent",
+      "Wolfgang Kröger",
+      "James H. Lambert",
+      "Anders Levermann",
+      "Benoit Montreuil",
+      "Jatin Nathwani",
+      "Raymond Nyer",
+      "Ortwin Renn",
+      "Benjamin Scharte",
+      "Alexander Scheffler",
+      "Miranda Schreurs",
+      "Thomas Thiel-Clemen"
+    ],
+    "venue": "Nature Climate Change",
+    "doi": "10.1038/nclimate2227",
+    "areas": [],
+    "volume": "4",
+    "number": "6",
+    "pages": "407-409",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-6c95baff0a0d1a",
+    "year": 2019,
+    "type": "Journal article",
+    "title": "Deterministic Dual-stack Query Tree RFID tag anti-collision algorithm",
+    "authors": [
+      "Yanling Zhou",
+      "Thomas Clemen"
+    ],
+    "venue": "Journal of Physics: Conference Series",
+    "doi": "10.1088/1742-6596/1423/1/012001",
+    "areas": [],
+    "volume": "1423",
+    "number": "1",
+    "pages": "012001",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-84c2fe0aec56e8",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "Operator Placement for Spatio-temporal Tasks",
+    "authors": [
+      "Daniel Glake",
+      "Mareike Schmidt",
+      "Felix Kiehn",
+      "Fabian Panse",
+      "Ulfia Lenfers",
+      "Thomas Clemen",
+      "Norbert Ritter"
+    ],
+    "venue": "2022 IEEE International Conference on Big Data (Big Data)",
+    "doi": "10.1109/bigdata55660.2022.10020279",
+    "areas": [],
+    "pages": "281-290",
+    "sources": [
+      "dblp · Thomas Clemen",
+      "dblp · Daniel Glake"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-ad4dc11a5736dc",
+    "year": 2021,
+    "type": "Conference paper",
+    "title": "Hierarchical Semantics Matching For Heterogeneous Spatio-temporal Sources",
+    "authors": [
+      "Daniel Glake",
+      "Norbert Ritter",
+      "Florian Ocker",
+      "Nima Ahmady-Moghaddam",
+      "Daniel Osterholz",
+      "Ulfia Lenfers",
+      "Thomas Clemen"
+    ],
+    "venue": "Proceedings of the 30th ACM International Conference on Information &amp; Knowledge Management",
+    "doi": "10.1145/3459637.3482350",
+    "areas": [],
+    "pages": "565-575",
+    "sources": [
+      "dblp · Thomas Clemen",
+      "dblp · Daniel Glake"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-08fd5848c67822",
+    "year": 2022,
+    "type": "Journal article",
+    "title": "Leveraging peer-to-peer farmer learning to facilitate better strategies in smallholder dairy husbandry",
+    "authors": [
+      "Devotha G Nyambo",
+      "Edith T Luhanga",
+      "Zaipuna O Yonah",
+      "Fidalis DN Mujibi",
+      "Thomas Clemen"
+    ],
+    "venue": "Adaptive Behavior",
+    "doi": "10.1177/1059712320971369",
+    "areas": [],
+    "volume": "30",
+    "number": "1",
+    "pages": "51-62",
+    "sources": [
+      "orcid · Thomas Clemen",
+      "dblp · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-c8b9bb93e6afea",
+    "year": 2022,
+    "type": "Journal article",
+    "title": "Polyglot data management",
+    "authors": [
+      "Felix Kiehn",
+      "Mareike Schmidt",
+      "Daniel Glake",
+      "Fabian Panse",
+      "Wolfram Wingerath",
+      "Benjamin Wollmer",
+      "Martin Poppinga",
+      "Norbert Ritter"
+    ],
+    "venue": "Proceedings of the VLDB Endowment",
+    "doi": "10.14778/3554821.3554891",
+    "areas": [],
+    "volume": "15",
+    "number": "12",
+    "pages": "3750-3753",
+    "sources": [
+      "dblp · Daniel Glake"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-63c6df107892e6",
+    "year": 2022,
+    "type": "Conference paper",
+    "title": "How Can We Provide Better Simulation-Based Policy Support?",
+    "authors": [
+      "Andreas Tolk",
+      "Thomas Clemen",
+      "Nigel Gilbert",
+      "Charles M. Macal"
+    ],
+    "venue": "2022 Annual Modeling and Simulation Conference (ANNSIM)",
+    "doi": "10.23919/annsim55834.2022.9859512",
+    "areas": [],
+    "pages": "188-198",
+    "sources": [
+      "dblp · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-76e626db17215a",
+    "year": 2023,
+    "type": "Journal article",
+    "title": "Differential Assessment of Strategies to Increase Milk Yield in Small-Scale Dairy Farming Systems Using Multi-Agent Modelling and Simulation",
+    "authors": [
+      "Devotha G. Nyambo",
+      "Thomas Clemen"
+    ],
+    "venue": "Agriculture",
+    "doi": "10.3390/agriculture13030590",
+    "areas": [],
+    "volume": "13",
+    "number": "3",
+    "pages": "590",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-68b5b9d4e9432a",
+    "year": 2023,
+    "type": "Journal article",
+    "title": "The Application of Artificial Intelligence Models for Food Security: A Review",
+    "authors": [
+      "Rebecca Sarku",
+      "Ulfia A. Clemen",
+      "Thomas Clemen"
+    ],
+    "venue": "Agriculture",
+    "doi": "10.3390/agriculture13102037",
+    "areas": [],
+    "volume": "13",
+    "number": "10",
+    "pages": "2037",
+    "sources": [
+      "orcid · Thomas Clemen",
+      "orcid · Ulfia A. Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-ed49b56125015f",
+    "year": 2022,
+    "type": "Journal article",
+    "title": "Review of Importance of Weather and Environmental Variables in Agent-Based Arbovirus Models",
+    "authors": [
+      "Luba Pascoe",
+      "Thomas Clemen",
+      "Karen Bradshaw",
+      "Devotha Nyambo"
+    ],
+    "venue": "International Journal of Environmental Research and Public Health",
+    "doi": "10.3390/ijerph192315578",
+    "areas": [],
+    "volume": "19",
+    "number": "23",
+    "pages": "15578",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-5b6bbd0ebf5ade",
+    "year": 2021,
+    "type": "Journal article",
+    "title": "Of Animal Husbandry and Food Production—A First Step towards a Modular Agent-Based Modelling Platform for Socio-Ecological Dynamics",
+    "authors": [
+      "Gerrit Günther",
+      "Thomas Clemen",
+      "Rainer Duttmann",
+      "Brigitta Schütt",
+      "Daniel Knitter"
+    ],
+    "venue": "Land",
+    "doi": "10.3390/land10121366",
+    "areas": [],
+    "volume": "10",
+    "number": "12",
+    "pages": "1366",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-8e688dce8c88c1",
+    "year": 2018,
+    "type": "Journal article",
+    "title": "Firewood Collection in South Africa: Adaptive Behavior in Social-Ecological Models",
+    "authors": [
+      "Ulfia A. Lenfers",
+      "Julius Weyl",
+      "Thomas Clemen"
+    ],
+    "venue": "Land",
+    "doi": "10.3390/land7030097",
+    "areas": [],
+    "volume": "7",
+    "number": "3",
+    "pages": "97",
+    "sources": [
+      "orcid · Thomas Clemen",
+      "orcid · Ulfia A. Clemen"
+    ],
+    "decision": "pending"
+  },
+  {
+    "id": "doi-53806f5786e99f",
+    "year": 2026,
+    "type": "Journal article",
+    "title": "IFWASTE: An Agent-Based Model for the Estimation of Household Food Waste",
+    "authors": [
+      "Ziynet Boz",
+      "Gregory A. Kiker",
+      "Helen Haase",
+      "Riley Orr",
+      "Amrit Vignesh",
+      "Catherine Campbell",
+      "Nevin Cohen",
+      "Kai Robertson",
+      "Cody Gusto",
+      "Thomas Clemen"
+    ],
+    "venue": "Sustainability",
+    "doi": "10.3390/su18126091",
+    "areas": [],
+    "volume": "18",
+    "number": "12",
+    "pages": "6091",
+    "sources": [
+      "orcid · Thomas Clemen"
+    ],
+    "decision": "pending"
+  }
+]
